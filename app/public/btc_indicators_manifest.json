@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T07:40:01.776633+00:00",
+  "generatedAt": "2026-11-28T19:57:05.956243+00:00",
   "latestDate": "2026-11-28",
-  "lastUpdated": "2026-11-28T07:40:01.748130+00:00",
+  "lastUpdated": "2026-11-28T19:57:05.937751+00:00",
   "historyRows": 6541,
   "historyLightRows": 923,
   "historyFiles": {
@@ -160,7 +160,7 @@
   },
   "reserveRiskHealth": {
     "primaryStatus": "healthy",
-    "primaryLatestNonNullDate": "2026-11-26",
+    "primaryLatestNonNullDate": "2026-11-27",
     "primaryTrailingNullDays": 0,
     "sourceMode": null
   },
@@ -192,7 +192,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6541,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-11-28",
       "latestNonNullDate": "2026-11-28",
       "status": "healthy"
@@ -248,9 +248,9 @@
     "reserve_risk": {
       "source": "https://bitcoin-data.com/v1/reserve-risk + legacy_bridge(https://charts.bgeometrics.com/files/reserve_risk.json < 2022-11-28)",
       "rows": 6541,
-      "nonNullRows": 5443,
+      "nonNullRows": 5444,
       "latestDate": "2026-11-28",
-      "latestNonNullDate": "2026-11-26",
+      "latestNonNullDate": "2026-11-27",
       "status": "healthy"
     }
   },
@@ -259,7 +259,7 @@
       "btcPrice": 0.0,
       "ma200w": 0.0,
       "realizedPrice": 1.0,
-      "reserveRisk": 2.0,
+      "reserveRisk": 1.0,
       "lthMvrv": 0.0,
       "lthSopr": 0.0,
       "mvrvZscore": 0.0,
@@ -389,11 +389,11 @@
     "officialHistoryRows": 116,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 0.9732,
+    "mnav": 0.9796,
     "band": "discount",
     "riskFlag": "stress",
     "isStale": false,
     "mstrTimestampUtc": "2026-11-27T18:00:00",
-    "btcTimestamp": "2026-11-28T07:39:00"
+    "btcTimestamp": "2026-11-28T19:56:00"
   }
 }
