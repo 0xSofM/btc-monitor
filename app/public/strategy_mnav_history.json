@@ -5173,5 +5173,23 @@
     "mstrTimestampUtc": "2026-11-27T18:00:00",
     "btcTimestamp": "2026-11-28T19:56:00",
     "source": "strategy_official_api"
+  },
+  {
+    "d": "2026-11-29",
+    "generatedAt": "2026-11-29T07:16:17.516469+00:00",
+    "mnav": 0.9766,
+    "mnavBand": "discount",
+    "riskFlag": "stress",
+    "enterpriseValueUsdM": 49448.0,
+    "btcReserveUsdM": 50631.0,
+    "marketCapUsdM": 35066.0,
+    "equityPremium": 0.6926,
+    "mstrPrice": 81.62,
+    "btcPrice": 59475.0,
+    "btcHoldings": 851305.0,
+    "satsPerShare": 185391.934,
+    "mstrTimestampUtc": "2026-11-27T18:00:00",
+    "btcTimestamp": "2026-11-29T07:15:00",
+    "source": "strategy_official_api"
   }
 ]
