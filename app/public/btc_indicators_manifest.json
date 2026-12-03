@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T02:08:46.953132+00:00",
-  "latestDate": "2026-12-02",
-  "lastUpdated": "2026-12-02T02:08:46.925547+00:00",
-  "historyRows": 6545,
+  "generatedAt": "2026-12-03T07:02:18.013326+00:00",
+  "latestDate": "2026-12-03",
+  "lastUpdated": "2026-12-03T07:02:17.994951+00:00",
+  "historyRows": 6546,
   "historyLightRows": 924,
   "historyFiles": {
     "full": "btc_indicators_history.json",
@@ -111,7 +111,7 @@
   "thresholdVersion": "v4_dynamic",
   "activeIndicatorCountV6": 8,
   "maxTotalScoreV6": 14,
-  "totalScoreV6": 5,
+  "totalScoreV6": 6,
   "dynamicThresholds": {
     "reserveRisk": {
       "trigger": 0.00059113972,
@@ -144,7 +144,7 @@
     },
     "lthSopr": {
       "trigger": 0.9711180771866669,
-      "deep": 0.8173766666666669,
+      "deep": 0.8179500000000001,
       "method": "rolling_quantile_no_lookahead",
       "windowDays": 1460,
       "minHistoryDays": 365,
@@ -160,97 +160,97 @@
   },
   "reserveRiskHealth": {
     "primaryStatus": "healthy",
-    "primaryLatestNonNullDate": "2026-11-30",
+    "primaryLatestNonNullDate": "2026-12-02",
     "primaryTrailingNullDays": 0,
     "sourceMode": null
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats)",
-      "rows": 6545,
-      "nonNullRows": 5240,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-02",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
+      "rows": 6546,
+      "nonNullRows": 5241,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "realized_price": {
       "source": "https://charts.bgeometrics.com/files/realized_price.json",
-      "rows": 6545,
-      "nonNullRows": 5652,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-11-30",
+      "rows": 6546,
+      "nonNullRows": 5654,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-02",
       "status": "healthy"
     },
     "lth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/lth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
-      "rows": 6545,
-      "nonNullRows": 5082,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-01",
+      "rows": 6546,
+      "nonNullRows": 5084,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
-      "rows": 6545,
+      "rows": 6546,
       "nonNullRows": 1463,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-02",
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "nupl": {
       "source": "https://charts.bgeometrics.com/files/nupl_data.json + https://bitcoin-data.com/v1/nupl + https://bitcoin-data.com/v1/nupl/1 + derived_from_bgeometrics_caps",
-      "rows": 6545,
-      "nonNullRows": 1463,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-02",
+      "rows": 6546,
+      "nonNullRows": 1462,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "sth_sopr": {
       "source": "https://charts.bgeometrics.com/files/sth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/realised/sthsopr_indicator/sthsopr_indicator_light.html",
-      "rows": 6545,
-      "nonNullRows": 6544,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-01",
+      "rows": 6546,
+      "nonNullRows": 6546,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "sth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/sth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_sth/mvrv_sth_light.html",
-      "rows": 6545,
-      "nonNullRows": 5082,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-01",
+      "rows": 6546,
+      "nonNullRows": 5084,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "lth_sopr": {
       "source": "https://charts.bgeometrics.com/files/lth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
-      "rows": 6545,
-      "nonNullRows": 5082,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-01",
+      "rows": 6546,
+      "nonNullRows": 5084,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "puell_multiple": {
       "source": "https://charts.bgeometrics.com/files/puell_multiple_data.json + https://bitcoin-data.com/v1/puell-multiple + derived_from_bgeometrics_caps",
-      "rows": 6545,
-      "nonNullRows": 6173,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-02",
+      "rows": 6546,
+      "nonNullRows": 6174,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "ma200w": {
       "source": "self_computed_from_btc_price",
-      "rows": 6545,
-      "nonNullRows": 4876,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-12-02",
+      "rows": 6546,
+      "nonNullRows": 4877,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     },
     "reserve_risk": {
-      "source": "https://bitcoin-data.com/v1/reserve-risk + legacy_bridge(https://charts.bgeometrics.com/files/reserve_risk.json < 2022-12-02)",
-      "rows": 6545,
-      "nonNullRows": 5447,
-      "latestDate": "2026-12-02",
-      "latestNonNullDate": "2026-11-30",
+      "source": "https://bitcoin-data.com/v1/reserve-risk + legacy_bridge(https://charts.bgeometrics.com/files/reserve_risk.json < 2022-12-03)",
+      "rows": 6546,
+      "nonNullRows": 5449,
+      "latestDate": "2026-12-03",
+      "latestNonNullDate": "2026-12-02",
       "status": "healthy"
     }
   },
@@ -258,21 +258,21 @@
     "indicatorLagDays": {
       "btcPrice": 0.0,
       "ma200w": 0.0,
-      "realizedPrice": 2.0,
-      "reserveRisk": 2.0,
-      "lthMvrv": 1.0,
-      "lthSopr": 1.0,
+      "realizedPrice": 1.0,
+      "reserveRisk": 1.0,
+      "lthMvrv": 0.0,
+      "lthSopr": 0.0,
       "mvrvZscore": 0.0,
       "nupl": 0.0,
-      "sthSopr": 1.0,
-      "sthMvrv": 1.0,
+      "sthSopr": 0.0,
+      "sthMvrv": 0.0,
       "puell": 0.0
     },
     "staleIndicators": [],
     "inactiveIndicators": [],
     "fallbackModeV6": "none",
-    "dataFreshnessScoreV6": 0.9285714285714286,
-    "signalConfidenceV6": 0.5571
+    "dataFreshnessScoreV6": 1.0,
+    "signalConfidenceV6": 0.6143
   },
   "schemaContract": {
     "canonicalModel": "core8_independent_valuation",
@@ -383,17 +383,17 @@
   "strategyMnavHealth": {
     "source": "strategy_official_api",
     "formula": "enterpriseValueUsd / btcReserveUsd",
-    "latestDate": "2026-12-02",
+    "latestDate": "2026-12-03",
     "historyStartDate": "2024-12-31",
-    "historyRows": 531,
-    "officialHistoryRows": 118,
+    "historyRows": 532,
+    "officialHistoryRows": 119,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0065,
+    "mnav": 1.0432,
     "band": "low_premium",
     "riskFlag": "normal",
     "isStale": false,
-    "mstrTimestampUtc": "2026-12-01T21:00:00",
-    "btcTimestamp": "2026-12-02T02:08:00"
+    "mstrTimestampUtc": "2026-12-02T21:00:00",
+    "btcTimestamp": "2026-12-03T07:02:00"
   }
 }
