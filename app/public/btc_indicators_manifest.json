@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:51:54.527187+00:00",
+  "generatedAt": "2026-12-04T20:44:50.344108+00:00",
   "latestDate": "2026-12-04",
-  "lastUpdated": "2026-12-04T07:51:54.506607+00:00",
+  "lastUpdated": "2026-12-04T20:44:50.316918+00:00",
   "historyRows": 6547,
   "historyLightRows": 924,
   "historyFiles": {
@@ -160,7 +160,7 @@
   },
   "reserveRiskHealth": {
     "primaryStatus": "healthy",
-    "primaryLatestNonNullDate": "2026-12-02",
+    "primaryLatestNonNullDate": "2026-12-03",
     "primaryTrailingNullDays": 0,
     "sourceMode": null
   },
@@ -192,7 +192,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6547,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-04",
       "latestNonNullDate": "2026-12-04",
       "status": "healthy"
@@ -248,9 +248,9 @@
     "reserve_risk": {
       "source": "https://bitcoin-data.com/v1/reserve-risk + legacy_bridge(https://charts.bgeometrics.com/files/reserve_risk.json < 2022-12-04)",
       "rows": 6547,
-      "nonNullRows": 5449,
+      "nonNullRows": 5450,
       "latestDate": "2026-12-04",
-      "latestNonNullDate": "2026-12-02",
+      "latestNonNullDate": "2026-12-03",
       "status": "healthy"
     }
   },
@@ -259,7 +259,7 @@
       "btcPrice": 0.0,
       "ma200w": 0.0,
       "realizedPrice": 1.0,
-      "reserveRisk": 2.0,
+      "reserveRisk": 1.0,
       "lthMvrv": 0.0,
       "lthSopr": 0.0,
       "mvrvZscore": 0.0,
@@ -386,14 +386,14 @@
     "latestDate": "2026-12-04",
     "historyStartDate": "2024-12-31",
     "historyRows": 533,
-    "officialHistoryRows": 120,
+    "officialHistoryRows": 121,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0454,
+    "mnav": 1.028,
     "band": "low_premium",
     "riskFlag": "normal",
     "isStale": false,
-    "mstrTimestampUtc": "2026-12-03T21:00:00",
-    "btcTimestamp": "2026-12-04T07:51:00"
+    "mstrTimestampUtc": "2026-12-04T20:44:00",
+    "btcTimestamp": "2026-12-04T20:44:00"
   }
 }
