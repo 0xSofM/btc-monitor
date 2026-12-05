@@ -908446,14 +908446,14 @@
     "priceMa200wRatio": 0.709991569317945,
     "priceRealizedRatio": 0.8496836167342222,
     "reserveRisk": 0.000854,
-    "lthMvrv": 0.8384,
+    "lthMvrv": 0.835701,
     "lthSopr": 0.5319074966850266,
     "lthSoprMa3": 0.5437101397943503,
-    "mvrvZscore": -0.2126,
+    "mvrvZscore": null,
     "nupl": null,
     "sthSopr": 0.9991225344562655,
     "sthSoprMa3": 0.9981894603979535,
-    "sthMvrv": 0.9079,
+    "sthMvrv": 0.918963,
     "puellMultiple": 0.5065571429,
     "signalPriceMa200w": true,
     "signalPriceRealized": true,
@@ -908461,11 +908461,11 @@
     "signalSthSopr": false,
     "signalSthMvrv": false,
     "signalSthGroup": false,
-    "signalReserveRiskV4": true,
-    "signalMvrvZscoreCore": true,
+    "signalReserveRiskV4": false,
+    "signalMvrvZscoreCore": false,
     "signalNupl": false,
     "signalNuplCore": false,
-    "signalValuationBlendV6": true,
+    "signalValuationBlendV6": false,
     "signalLthMvrv": true,
     "signalLthSopr": true,
     "signalSthSoprTrigger": false,
@@ -908473,23 +908473,23 @@
     "signalPuell": true,
     "signalCount": 4,
     "activeIndicatorCount": 5,
-    "signalCountV4": 6,
-    "activeIndicatorCountV4": 7,
-    "signalCountV6": 5,
+    "signalCountV4": 5,
+    "activeIndicatorCountV4": 6,
+    "signalCountV6": 4,
     "activeIndicatorCountV6": 8,
     "scorePriceMa200w": 2,
     "scorePriceRealized": 2,
     "scoreReserveRisk": 2,
-    "scoreReserveRiskV4": 1,
+    "scoreReserveRiskV4": 0,
     "scoreReserveRiskPrimary": 2,
     "scoreReserveRiskReplacement": 2,
     "scoreLthMvrv": 2,
     "scoreLthSopr": 2,
-    "scoreMvrvZscore": 1,
-    "scoreMvrvZscoreCore": 1,
+    "scoreMvrvZscore": 0,
+    "scoreMvrvZscoreCore": 0,
     "scoreNupl": 0,
     "scoreNuplCore": 0,
-    "valuationBlendScoreV6": 1,
+    "valuationBlendScoreV6": 0,
     "scoreSthSopr": 0,
     "scoreSthMvrv": 0,
     "scoreSthGroup": 0,
@@ -908499,34 +908499,34 @@
     "signalScoreV2Min3d": 7.0,
     "signalConfirmed3d": true,
     "signalBandV2": "accumulate",
-    "valuationScore": 6,
-    "maxValuationScore": 8,
+    "valuationScore": 5,
+    "maxValuationScore": 6,
     "triggerScore": 0,
     "maxTriggerScore": 2,
     "confirmationScore": 4,
     "maxConfirmationScore": 4,
     "auxiliaryScore": 0,
     "maxAuxiliaryScore": 2,
-    "totalScoreV4": 10,
-    "maxTotalScoreV4": 14,
+    "totalScoreV4": 9,
+    "maxTotalScoreV4": 12,
     "totalScoreV4Min3d": 9.0,
     "signalConfirmed3dV4": true,
     "signalBandV4": "accumulate",
-    "valuationScoreV6": 4,
+    "valuationScoreV6": 3,
     "maxValuationScoreV6": 8,
     "triggerScoreV6": 0,
     "maxTriggerScoreV6": 2,
     "confirmationScoreV6": 4,
     "maxConfirmationScoreV6": 4,
-    "totalScoreV6": 8,
+    "totalScoreV6": 7,
     "maxTotalScoreV6": 14,
     "totalScoreV6Min3d": 7.0,
     "signalConfirmed3dV6": false,
     "signalBandV6": "focus",
-    "signalConfidence": 0.8071,
-    "signalConfidenceV6": 0.5982,
-    "dataFreshnessScore": 1.0,
-    "dataFreshnessScoreV6": 0.875,
+    "signalConfidence": 0.5875,
+    "signalConfidenceV6": 0.325,
+    "dataFreshnessScore": 0.875,
+    "dataFreshnessScoreV6": 0.75,
     "thresholds": {
       "reserveRisk": {
         "trigger": 0.001732,
@@ -908560,9 +908560,9 @@
     "signalsV6": {
       "priceMa200w": true,
       "priceRealized": true,
-      "mvrvZscore": true,
+      "mvrvZscore": false,
       "nupl": false,
-      "valuationBlend": true,
+      "valuationBlend": false,
       "sthMvrv": false,
       "sthSoprTrigger": false,
       "lthMvrv": true,
@@ -908576,12 +908576,13 @@
     "reserveRiskLagDays": 0,
     "reserveRiskPrimaryLagDays": -1461,
     "reserveRiskReplacementLagDays": 0,
-    "reserveRiskSourceModeV4": "compat_mvrv_zscore",
+    "reserveRiskSourceModeV4": "inactive",
     "reserveRiskSoftFallbackActive": false,
     "reserveRiskFallbackLagDaysV4": null,
-    "fallbackMode": "none",
-    "fallbackModeV6": "none",
+    "fallbackMode": "mvrv_zscore_inactive",
+    "fallbackModeV6": "valuation_metrics_inactive",
     "staleIndicators": [
+      "mvrvZscore",
       "nupl"
     ],
     "indicatorSet": "core8_bottom_independent_valuation_current",
@@ -908594,7 +908595,7 @@
       "reserve_risk": "2022-12-04",
       "lth_mvrv": "2022-12-04",
       "lth_sopr": "2022-12-04",
-      "mvrv_zscore": "2022-12-04",
+      "mvrv_zscore": null,
       "nupl": null,
       "sth_sopr": "2022-12-04",
       "sth_mvrv": "2022-12-04",
@@ -908606,7 +908607,7 @@
       "reserveRisk": "2022-12-04",
       "lthMvrv": "2022-12-04",
       "lthSopr": "2022-12-04",
-      "mvrvZscore": "2022-12-04",
+      "mvrvZscore": null,
       "nupl": null,
       "sthSopr": "2022-12-04",
       "sthMvrv": "2022-12-04",
@@ -908859,7 +908860,7 @@
     "maxAuxiliaryScore": 2,
     "totalScoreV4": 10,
     "maxTotalScoreV4": 14,
-    "totalScoreV4Min3d": 10.0,
+    "totalScoreV4Min3d": 9.0,
     "signalConfirmed3dV4": true,
     "signalBandV4": "accumulate",
     "valuationScoreV6": 6,
@@ -908870,7 +908871,7 @@
     "maxConfirmationScoreV6": 4,
     "totalScoreV6": 10,
     "maxTotalScoreV6": 14,
-    "totalScoreV6Min3d": 8.0,
+    "totalScoreV6Min3d": 7.0,
     "signalConfirmed3dV6": false,
     "signalBandV6": "accumulate",
     "signalConfidence": 0.8071,
@@ -977269,7 +977270,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.9079,
+        "trigger": 0.90804601,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -977443,7 +977444,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90804601,
+        "trigger": 0.90818999,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -977617,7 +977618,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -977791,7 +977792,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -977965,7 +977966,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -978139,7 +978140,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -978313,7 +978314,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -978487,7 +978488,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -978661,7 +978662,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -978835,7 +978836,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979009,7 +979010,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979183,7 +979184,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979357,7 +979358,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979531,7 +979532,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979705,7 +979706,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -979879,7 +979880,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980053,7 +980054,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980227,7 +980228,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980401,7 +980402,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980575,7 +980576,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980749,7 +980750,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -980923,7 +980924,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981097,7 +981098,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981271,7 +981272,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981445,7 +981446,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981619,7 +981620,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981793,7 +981794,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -981967,7 +981968,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -982141,7 +982142,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -982315,7 +982316,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -982489,7 +982490,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -982663,7 +982664,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -982837,7 +982838,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983011,7 +983012,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983185,7 +983186,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983359,7 +983360,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983533,7 +983534,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983707,7 +983708,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -983881,7 +983882,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984055,7 +984056,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984229,7 +984230,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984403,7 +984404,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984577,7 +984578,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984751,7 +984752,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -984925,7 +984926,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985099,7 +985100,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985273,7 +985274,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985447,7 +985448,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985621,7 +985622,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985795,7 +985796,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -985969,7 +985970,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -986143,7 +986144,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -986317,7 +986318,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -986491,7 +986492,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -986665,7 +986666,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -986839,7 +986840,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987013,7 +987014,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987187,7 +987188,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987361,7 +987362,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987535,7 +987536,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987709,7 +987710,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -987883,7 +987884,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988057,7 +988058,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988231,7 +988232,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988405,7 +988406,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988579,7 +988580,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90818999,
+        "trigger": 0.90821023,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988753,7 +988754,7 @@
         "deep": 0.9850429441225702
       },
       "sthMvrv": {
-        "trigger": 0.90821023,
+        "trigger": 0.90834771,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -988927,7 +988928,7 @@
         "deep": 0.9850697132278924
       },
       "sthMvrv": {
-        "trigger": 0.90821023,
+        "trigger": 0.90834771,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -989101,7 +989102,7 @@
         "deep": 0.9850853338334697
       },
       "sthMvrv": {
-        "trigger": 0.90821023,
+        "trigger": 0.90834771,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -989275,7 +989276,7 @@
         "deep": 0.9852427530213795
       },
       "sthMvrv": {
-        "trigger": 0.90834771,
+        "trigger": 0.90849006,
         "deep": 0.8212511250000001
       },
       "lthSopr": {
@@ -989449,7 +989450,7 @@
         "deep": 0.9853394507549316
       },
       "sthMvrv": {
-        "trigger": 0.90849006,
+        "trigger": 0.9086674,
         "deep": 0.82127372
       },
       "lthSopr": {
@@ -989623,7 +989624,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.9086674,
+        "trigger": 0.90889111,
         "deep": 0.8219688
       },
       "lthSopr": {
@@ -989797,7 +989798,7 @@
         "deep": 0.9853926769222696
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.822018125
       },
       "lthSopr": {
@@ -989971,7 +989972,7 @@
         "deep": 0.9854242629788564
       },
       "sthMvrv": {
-        "trigger": 0.90908463,
+        "trigger": 0.90913892,
         "deep": 0.8224503550000001
       },
       "lthSopr": {
@@ -990145,7 +990146,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.90913892,
+        "trigger": 0.90930661,
         "deep": 0.82250846
       },
       "lthSopr": {
@@ -990319,7 +990320,7 @@
         "deep": 0.9854648133059905
       },
       "sthMvrv": {
-        "trigger": 0.90930661,
+        "trigger": 0.9094501300000001,
         "deep": 0.823157515
       },
       "lthSopr": {
@@ -990493,7 +990494,7 @@
         "deep": 0.985504497531341
       },
       "sthMvrv": {
-        "trigger": 0.9094501300000001,
+        "trigger": 0.90964321,
         "deep": 0.824199075
       },
       "lthSopr": {
@@ -990667,7 +990668,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.90964321,
+        "trigger": 0.91016199,
         "deep": 0.8244869
       },
       "lthSopr": {
@@ -990841,7 +990842,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91016199,
+        "trigger": 0.91048272,
         "deep": 0.825191765
       },
       "lthSopr": {
@@ -991015,7 +991016,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91048272,
+        "trigger": 0.91059328,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -991189,7 +991190,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91059328,
+        "trigger": 0.91085296,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -991363,7 +991364,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91085296,
+        "trigger": 0.9109910400000001,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -991537,7 +991538,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9109910400000001,
+        "trigger": 0.91242755,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -991711,7 +991712,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.9125443000000001,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -991885,7 +991886,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9125443000000001,
+        "trigger": 0.91306115,
         "deep": 0.82563967
       },
       "lthSopr": {
@@ -992059,7 +992060,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91306115,
+        "trigger": 0.91318184,
         "deep": 0.82660456
       },
       "lthSopr": {
@@ -992233,7 +992234,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.91318184,
+        "trigger": 0.91319916,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -992407,7 +992408,7 @@
         "deep": 0.9855431686961413
       },
       "sthMvrv": {
-        "trigger": 0.91319916,
+        "trigger": 0.91384449,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -992581,7 +992582,7 @@
         "deep": 0.9855648031995038
       },
       "sthMvrv": {
-        "trigger": 0.91384449,
+        "trigger": 0.91389951,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -992755,7 +992756,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.91389951,
+        "trigger": 0.914365,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -992929,7 +992930,7 @@
         "deep": 0.985581111117263
       },
       "sthMvrv": {
-        "trigger": 0.914365,
+        "trigger": 0.9147441,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993103,7 +993104,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9147441,
+        "trigger": 0.91501273,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993277,7 +993278,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.91501273,
+        "trigger": 0.9152449,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993451,7 +993452,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9152449,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993625,7 +993626,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9152449,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993799,7 +993800,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9152449,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -993973,7 +993974,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9152449,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -994147,7 +994148,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9152449,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -994321,7 +994322,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9156069600000001,
+        "trigger": 0.91567113,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -994495,7 +994496,7 @@
         "deep": 0.9857568580317297
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9162617599999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -994669,7 +994670,7 @@
         "deep": 0.9858188250573743
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9162617599999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -994843,7 +994844,7 @@
         "deep": 0.9858628174737347
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9162617599999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995017,7 +995018,7 @@
         "deep": 0.9858628174737347
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9162617599999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995191,7 +995192,7 @@
         "deep": 0.9858628174737347
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995365,7 +995366,7 @@
         "deep": 0.9858188250573743
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995539,7 +995540,7 @@
         "deep": 0.9857568580317297
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995713,7 +995714,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -995887,7 +995888,7 @@
         "deep": 0.985581111117263
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996061,7 +996062,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996235,7 +996236,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996409,7 +996410,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996583,7 +996584,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996757,7 +996758,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -996931,7 +996932,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997105,7 +997106,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997279,7 +997280,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997453,7 +997454,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997627,7 +997628,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997801,7 +997802,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -997975,7 +997976,7 @@
         "deep": 0.9855670929229511
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -998149,7 +998150,7 @@
         "deep": 0.9855648031995038
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -998323,7 +998324,7 @@
         "deep": 0.9855431686961413
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -998497,7 +998498,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -998671,7 +998672,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -998845,7 +998846,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999019,7 +999020,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999193,7 +999194,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999367,7 +999368,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999541,7 +999542,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999715,7 +999716,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -999889,7 +999890,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000063,7 +1000064,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000237,7 +1000238,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000411,7 +1000412,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000585,7 +1000586,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000759,7 +1000760,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1000933,7 +1000934,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001107,7 +1001108,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001281,7 +1001282,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001455,7 +1001456,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001629,7 +1001630,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001803,7 +1001804,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1001977,7 +1001978,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1002151,7 +1002152,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1002325,7 +1002326,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1002499,7 +1002500,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1002673,7 +1002674,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1002847,7 +1002848,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003021,7 +1003022,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003195,7 +1003196,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003369,7 +1003370,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003543,7 +1003544,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003717,7 +1003718,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1003891,7 +1003892,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004065,7 +1004066,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004239,7 +1004240,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004413,7 +1004414,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004587,7 +1004588,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004761,7 +1004762,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1004935,7 +1004936,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005109,7 +1005110,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005283,7 +1005284,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005457,7 +1005458,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005631,7 +1005632,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005805,7 +1005806,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1005979,7 +1005980,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1006153,7 +1006154,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1006327,7 +1006328,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1006501,7 +1006502,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1006675,7 +1006676,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1006849,7 +1006850,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007023,7 +1007024,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007197,7 +1007198,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007371,7 +1007372,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007545,7 +1007546,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007719,7 +1007720,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1007893,7 +1007894,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008067,7 +1008068,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008241,7 +1008242,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008415,7 +1008416,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008589,7 +1008590,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008763,7 +1008764,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1008937,7 +1008938,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009111,7 +1009112,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009285,7 +1009286,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9162617599999999,
+        "trigger": 0.9165078099999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009459,7 +1009460,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9162617599999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009633,7 +1009634,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9156069600000001,
+        "trigger": 0.91567113,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009807,7 +1009808,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.91522663,
+        "trigger": 0.9156069600000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1009981,7 +1009982,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9147441,
+        "trigger": 0.91522663,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1010155,7 +1010156,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.914365,
+        "trigger": 0.9147441,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1010329,7 +1010330,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.91389951,
+        "trigger": 0.914365,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1010503,7 +1010504,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.91386549,
+        "trigger": 0.91389951,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1010677,7 +1010678,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1010851,7 +1010852,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011025,7 +1011026,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011199,7 +1011200,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011373,7 +1011374,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011547,7 +1011548,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011721,7 +1011722,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1011895,7 +1011896,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012069,7 +1012070,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012243,7 +1012244,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012417,7 +1012418,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012591,7 +1012592,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012765,7 +1012766,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1012939,7 +1012940,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013113,7 +1013114,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013287,7 +1013288,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013461,7 +1013462,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013635,7 +1013636,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013809,7 +1013810,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1013983,7 +1013984,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1014157,7 +1014158,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1014331,7 +1014332,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1014505,7 +1014506,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.9134789999999999,
+        "trigger": 0.91386549,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1014679,7 +1014680,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.91319916,
+        "trigger": 0.9134789999999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1014853,7 +1014854,7 @@
         "deep": 0.985504497531341
       },
       "sthMvrv": {
-        "trigger": 0.91318184,
+        "trigger": 0.91319916,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015027,7 +1015028,7 @@
         "deep": 0.9854648133059905
       },
       "sthMvrv": {
-        "trigger": 0.913065,
+        "trigger": 0.91318184,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015201,7 +1015202,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015375,7 +1015376,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015549,7 +1015550,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015723,7 +1015724,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1015897,7 +1015898,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016071,7 +1016072,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016245,7 +1016246,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016419,7 +1016420,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016593,7 +1016594,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016767,7 +1016768,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1016941,7 +1016942,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017115,7 +1017116,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017289,7 +1017290,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017463,7 +1017464,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017637,7 +1017638,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017811,7 +1017812,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1017985,7 +1017986,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1018159,7 +1018160,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1018333,7 +1018334,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1018507,7 +1018508,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1018681,7 +1018682,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1018855,7 +1018856,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019029,7 +1019030,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019203,7 +1019204,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019377,7 +1019378,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019551,7 +1019552,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019725,7 +1019726,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1019899,7 +1019900,7 @@
         "deep": 0.9854242629788564
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020073,7 +1020074,7 @@
         "deep": 0.9853926769222696
       },
       "sthMvrv": {
-        "trigger": 0.91242755,
+        "trigger": 0.91259545,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020247,7 +1020248,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.9109910400000001,
+        "trigger": 0.91242755,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020421,7 +1020422,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.91085296,
+        "trigger": 0.9109910400000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020595,7 +1020596,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.91059328,
+        "trigger": 0.91085296,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020769,7 +1020770,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1020943,7 +1020944,7 @@
         "deep": 0.9853394507549316
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021117,7 +1021118,7 @@
         "deep": 0.9852427530213795
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021291,7 +1021292,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021465,7 +1021466,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021639,7 +1021640,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021813,7 +1021814,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1021987,7 +1021988,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1022161,7 +1022162,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1022335,7 +1022336,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1022509,7 +1022510,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1022683,7 +1022684,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1022857,7 +1022858,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023031,7 +1023032,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023205,7 +1023206,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023379,7 +1023380,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023553,7 +1023554,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023727,7 +1023728,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1023901,7 +1023902,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024075,7 +1024076,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024249,7 +1024250,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024423,7 +1024424,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024597,7 +1024598,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024771,7 +1024772,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1024945,7 +1024946,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025119,7 +1025120,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025293,7 +1025294,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025467,7 +1025468,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025641,7 +1025642,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025815,7 +1025816,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1025989,7 +1025990,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1026163,7 +1026164,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1026337,7 +1026338,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1026511,7 +1026512,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1026685,7 +1026686,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1026859,7 +1026860,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027033,7 +1027034,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027207,7 +1027208,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027381,7 +1027382,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027555,7 +1027556,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027729,7 +1027730,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1027903,7 +1027904,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028077,7 +1028078,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028251,7 +1028252,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028425,7 +1028426,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028599,7 +1028600,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028773,7 +1028774,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1028947,7 +1028948,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029121,7 +1029122,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029295,7 +1029296,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029469,7 +1029470,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029643,7 +1029644,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029817,7 +1029818,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1029991,7 +1029992,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1030165,7 +1030166,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1030339,7 +1030340,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1030513,7 +1030514,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1030687,7 +1030688,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1030861,7 +1030862,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031035,7 +1031036,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031209,7 +1031210,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031383,7 +1031384,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031557,7 +1031558,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031731,7 +1031732,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1031905,7 +1031906,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032079,7 +1032080,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032253,7 +1032254,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032427,7 +1032428,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032601,7 +1032602,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032775,7 +1032776,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1032949,7 +1032950,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033123,7 +1033124,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033297,7 +1033298,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033471,7 +1033472,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033645,7 +1033646,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033819,7 +1033820,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1033993,7 +1033994,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1034167,7 +1034168,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1034341,7 +1034342,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1034515,7 +1034516,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1034689,7 +1034690,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1034863,7 +1034864,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035037,7 +1035038,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035211,7 +1035212,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035385,7 +1035386,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035559,7 +1035560,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035733,7 +1035734,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1035907,7 +1035908,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036081,7 +1036082,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036255,7 +1036256,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036429,7 +1036430,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036603,7 +1036604,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036777,7 +1036778,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1036951,7 +1036952,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037125,7 +1037126,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037299,7 +1037300,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037473,7 +1037474,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037647,7 +1037648,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037821,7 +1037822,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1037995,7 +1037996,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1038169,7 +1038170,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1038343,7 +1038344,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1038517,7 +1038518,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1038691,7 +1038692,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1038865,7 +1038866,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039039,7 +1039040,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039213,7 +1039214,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039387,7 +1039388,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039561,7 +1039562,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039735,7 +1039736,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1039909,7 +1039910,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040083,7 +1040084,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040257,7 +1040258,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040431,7 +1040432,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040605,7 +1040606,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040779,7 +1040780,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1040953,7 +1040954,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041127,7 +1041128,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041301,7 +1041302,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041475,7 +1041476,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041649,7 +1041650,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041823,7 +1041824,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1041997,7 +1041998,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1042171,7 +1042172,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1042345,7 +1042346,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1042519,7 +1042520,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1042693,7 +1042694,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1042867,7 +1042868,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043041,7 +1043042,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043215,7 +1043216,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043389,7 +1043390,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043563,7 +1043564,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043737,7 +1043738,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1043911,7 +1043912,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044085,7 +1044086,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044259,7 +1044260,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044433,7 +1044434,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044607,7 +1044608,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044781,7 +1044782,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1044955,7 +1044956,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045129,7 +1045130,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045303,7 +1045304,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045477,7 +1045478,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045651,7 +1045652,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045825,7 +1045826,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1045999,7 +1046000,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1046173,7 +1046174,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1046347,7 +1046348,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1046521,7 +1046522,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1046695,7 +1046696,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1046869,7 +1046870,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047043,7 +1047044,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047217,7 +1047218,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047391,7 +1047392,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047565,7 +1047566,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047739,7 +1047740,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1047913,7 +1047914,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048087,7 +1048088,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048261,7 +1048262,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048435,7 +1048436,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048609,7 +1048610,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048783,7 +1048784,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1048957,7 +1048958,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1049131,7 +1049132,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1049305,7 +1049306,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1049479,7 +1049480,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1049653,7 +1049654,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1049827,7 +1049828,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050001,7 +1050002,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050175,7 +1050176,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050349,7 +1050350,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050523,7 +1050524,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050697,7 +1050698,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1050871,7 +1050872,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051045,7 +1051046,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051219,7 +1051220,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051393,7 +1051394,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051567,7 +1051568,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051741,7 +1051742,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1051915,7 +1051916,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052089,7 +1052090,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052263,7 +1052264,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052437,7 +1052438,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.910386,
+        "trigger": 0.9104967199999999,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052611,7 +1052612,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.91016199,
+        "trigger": 0.910386,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052785,7 +1052786,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.91016199,
+        "trigger": 0.910386,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1052959,7 +1052960,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.91016199,
+        "trigger": 0.910386,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1053133,7 +1053134,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90964321,
+        "trigger": 0.91016199,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1053307,7 +1053308,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90964321,
+        "trigger": 0.91016199,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1053481,7 +1053482,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90964321,
+        "trigger": 0.91016199,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1053655,7 +1053656,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9094501300000001,
+        "trigger": 0.90964321,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1053829,7 +1053830,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9094501300000001,
+        "trigger": 0.90964321,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054003,7 +1054004,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90930661,
+        "trigger": 0.9094501300000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054177,7 +1054178,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90930661,
+        "trigger": 0.9094501300000001,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054351,7 +1054352,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90913892,
+        "trigger": 0.90930661,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054525,7 +1054526,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90908463,
+        "trigger": 0.90913892,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054699,7 +1054700,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1054873,7 +1054874,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055047,7 +1055048,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055221,7 +1055222,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055395,7 +1055396,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055569,7 +1055570,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055743,7 +1055744,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9086674,
+        "trigger": 0.90889111,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1055917,7 +1055918,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90849006,
+        "trigger": 0.9086674,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056091,7 +1056092,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90835394,
+        "trigger": 0.90849006,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056265,7 +1056266,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90829377,
+        "trigger": 0.90835394,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056439,7 +1056440,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90829377,
+        "trigger": 0.90835394,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056613,7 +1056614,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90829377,
+        "trigger": 0.90835394,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056787,7 +1056788,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.90821023,
+        "trigger": 0.90829377,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1056961,7 +1056962,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.908179,
+        "trigger": 0.90821023,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1057135,7 +1057136,7 @@
         "deep": 0.9850845996181457
       },
       "sthMvrv": {
-        "trigger": 0.9079,
+        "trigger": 0.908179,
         "deep": 0.827035615
       },
       "lthSopr": {
@@ -1064965,7 +1064966,7 @@
         "deep": 0.9853750684814329
       },
       "sthMvrv": {
-        "trigger": 0.9079,
+        "trigger": 0.908179,
         "deep": 0.8276058399999999
       },
       "lthSopr": {
@@ -1065139,7 +1065140,7 @@
         "deep": 0.9853926769222696
       },
       "sthMvrv": {
-        "trigger": 0.908179,
+        "trigger": 0.90821023,
         "deep": 0.8284356350000001
       },
       "lthSopr": {
@@ -1065313,7 +1065314,7 @@
         "deep": 0.9854242629788564
       },
       "sthMvrv": {
-        "trigger": 0.90821023,
+        "trigger": 0.90829377,
         "deep": 0.83001286
       },
       "lthSopr": {
@@ -1065487,7 +1065488,7 @@
         "deep": 0.9854337319003481
       },
       "sthMvrv": {
-        "trigger": 0.90829377,
+        "trigger": 0.9083,
         "deep": 0.83036815
       },
       "lthSopr": {
@@ -1065661,7 +1065662,7 @@
         "deep": 0.9854648133059905
       },
       "sthMvrv": {
-        "trigger": 0.9083,
+        "trigger": 0.90835394,
         "deep": 0.83080167
       },
       "lthSopr": {
@@ -1065835,7 +1065836,7 @@
         "deep": 0.985504497531341
       },
       "sthMvrv": {
-        "trigger": 0.90835394,
+        "trigger": 0.90849006,
         "deep": 0.831356435
       },
       "lthSopr": {
@@ -1066009,7 +1066010,7 @@
         "deep": 0.9855081144536738
       },
       "sthMvrv": {
-        "trigger": 0.90849006,
+        "trigger": 0.9086674,
         "deep": 0.831539085
       },
       "lthSopr": {
@@ -1066183,7 +1066184,7 @@
         "deep": 0.9855210662314984
       },
       "sthMvrv": {
-        "trigger": 0.9086674,
+        "trigger": 0.90889111,
         "deep": 0.831764055
       },
       "lthSopr": {
@@ -1066357,7 +1066358,7 @@
         "deep": 0.9855431686961413
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.831884905
       },
       "lthSopr": {
@@ -1066531,7 +1066532,7 @@
         "deep": 0.9855663367128991
       },
       "sthMvrv": {
-        "trigger": 0.90908463,
+        "trigger": 0.90913892,
         "deep": 0.832507565
       },
       "lthSopr": {
@@ -1066705,7 +1066706,7 @@
         "deep": 0.985581111117263
       },
       "sthMvrv": {
-        "trigger": 0.90913892,
+        "trigger": 0.90930661,
         "deep": 0.833245065
       },
       "lthSopr": {
@@ -1066879,7 +1066880,7 @@
         "deep": 0.9857283320042912
       },
       "sthMvrv": {
-        "trigger": 0.90930661,
+        "trigger": 0.90939433,
         "deep": 0.83335399
       },
       "lthSopr": {
@@ -1067053,7 +1067054,7 @@
         "deep": 0.9857568580317297
       },
       "sthMvrv": {
-        "trigger": 0.90939433,
+        "trigger": 0.9094558,
         "deep": 0.83466554
       },
       "lthSopr": {
@@ -1067227,7 +1067228,7 @@
         "deep": 0.9858188250573743
       },
       "sthMvrv": {
-        "trigger": 0.9094558,
+        "trigger": 0.90964321,
         "deep": 0.8352148
       },
       "lthSopr": {
@@ -1067401,7 +1067402,7 @@
         "deep": 0.9858628174737347
       },
       "sthMvrv": {
-        "trigger": 0.90964321,
+        "trigger": 0.91016199,
         "deep": 0.835683655
       },
       "lthSopr": {
@@ -1067575,7 +1067576,7 @@
         "deep": 0.9858938510129085
       },
       "sthMvrv": {
-        "trigger": 0.91016199,
+        "trigger": 0.910386,
         "deep": 0.8357424600000001
       },
       "lthSopr": {
@@ -1067749,7 +1067750,7 @@
         "deep": 0.9859549942341226
       },
       "sthMvrv": {
-        "trigger": 0.910386,
+        "trigger": 0.9104967199999999,
         "deep": 0.8359929700000001
       },
       "lthSopr": {
@@ -1067923,7 +1067924,7 @@
         "deep": 0.9859597409305005
       },
       "sthMvrv": {
-        "trigger": 0.9104967199999999,
+        "trigger": 0.91059328,
         "deep": 0.8376135499999999
       },
       "lthSopr": {
@@ -1068097,7 +1068098,7 @@
         "deep": 0.9859776826783937
       },
       "sthMvrv": {
-        "trigger": 0.91059328,
+        "trigger": 0.91085296,
         "deep": 0.8381815199999999
       },
       "lthSopr": {
@@ -1068271,7 +1068272,7 @@
         "deep": 0.9859809916289956
       },
       "sthMvrv": {
-        "trigger": 0.91085296,
+        "trigger": 0.9109910400000001,
         "deep": 0.838432565
       },
       "lthSopr": {
@@ -1068445,7 +1068446,7 @@
         "deep": 0.986046443081053
       },
       "sthMvrv": {
-        "trigger": 0.9109910400000001,
+        "trigger": 0.911837,
         "deep": 0.8385394300000001
       },
       "lthSopr": {
@@ -1068619,7 +1068620,7 @@
         "deep": 0.986133920717247
       },
       "sthMvrv": {
-        "trigger": 0.911837,
+        "trigger": 0.91249055,
         "deep": 0.8391731450000001
       },
       "lthSopr": {
@@ -1068793,7 +1068794,7 @@
         "deep": 0.986250980783389
       },
       "sthMvrv": {
-        "trigger": 0.91249055,
+        "trigger": 0.91259545,
         "deep": 0.8403588249999999
       },
       "lthSopr": {
@@ -1068967,7 +1068968,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.91259545,
+        "trigger": 0.913065,
         "deep": 0.841143085
       },
       "lthSopr": {
@@ -1069141,7 +1069142,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.913065,
+        "trigger": 0.91318184,
         "deep": 0.841143085
       },
       "lthSopr": {
@@ -1069315,7 +1069316,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.91318184,
+        "trigger": 0.91319916,
         "deep": 0.841143085
       },
       "lthSopr": {
@@ -1069489,7 +1069490,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.91319916,
+        "trigger": 0.913293,
         "deep": 0.8412664999999999
       },
       "lthSopr": {
@@ -1069663,7 +1069664,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.913293,
+        "trigger": 0.913486,
         "deep": 0.8424550199999999
       },
       "lthSopr": {
@@ -1069837,7 +1069838,7 @@
         "deep": 0.9862658970119296
       },
       "sthMvrv": {
-        "trigger": 0.913486,
+        "trigger": 0.91386549,
         "deep": 0.84347072
       },
       "lthSopr": {
@@ -1070011,7 +1070012,7 @@
         "deep": 0.9862890114529681
       },
       "sthMvrv": {
-        "trigger": 0.91386549,
+        "trigger": 0.91389951,
         "deep": 0.844053155
       },
       "lthSopr": {
@@ -1070185,7 +1070186,7 @@
         "deep": 0.9863607242983065
       },
       "sthMvrv": {
-        "trigger": 0.91389951,
+        "trigger": 0.914365,
         "deep": 0.844500495
       },
       "lthSopr": {
@@ -1070359,7 +1070360,7 @@
         "deep": 0.9863748568621068
       },
       "sthMvrv": {
-        "trigger": 0.914365,
+        "trigger": 0.9147441,
         "deep": 0.84541152
       },
       "lthSopr": {
@@ -1070533,7 +1070534,7 @@
         "deep": 0.9865820418924871
       },
       "sthMvrv": {
-        "trigger": 0.9147441,
+        "trigger": 0.9149839000000001,
         "deep": 0.8462652150000001
       },
       "lthSopr": {
@@ -1070707,7 +1070708,7 @@
         "deep": 0.9866007305990006
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.84658836
       },
       "lthSopr": {
@@ -1070881,7 +1070882,7 @@
         "deep": 0.9866305987579707
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8476334799999999
       },
       "lthSopr": {
@@ -1071055,7 +1071056,7 @@
         "deep": 0.9866720448499114
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.91525673,
         "deep": 0.8478128549999999
       },
       "lthSopr": {
@@ -1071229,7 +1071230,7 @@
         "deep": 0.9867405341888769
       },
       "sthMvrv": {
-        "trigger": 0.91525673,
+        "trigger": 0.9156069600000001,
         "deep": 0.847836335
       },
       "lthSopr": {
@@ -1071403,7 +1071404,7 @@
         "deep": 0.9867537750958285
       },
       "sthMvrv": {
-        "trigger": 0.9156069600000001,
+        "trigger": 0.91567113,
         "deep": 0.848046405
       },
       "lthSopr": {
@@ -1071577,7 +1071578,7 @@
         "deep": 0.986768768844073
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9157911799999999,
         "deep": 0.84827209
       },
       "lthSopr": {
@@ -1071751,7 +1071752,7 @@
         "deep": 0.9868043954485602
       },
       "sthMvrv": {
-        "trigger": 0.9157911799999999,
+        "trigger": 0.916079,
         "deep": 0.848555025
       },
       "lthSopr": {
@@ -1071925,7 +1071926,7 @@
         "deep": 0.9868043954485602
       },
       "sthMvrv": {
-        "trigger": 0.916079,
+        "trigger": 0.91629158,
         "deep": 0.84899732
       },
       "lthSopr": {
@@ -1072099,7 +1072100,7 @@
         "deep": 0.9868120478862326
       },
       "sthMvrv": {
-        "trigger": 0.91629158,
+        "trigger": 0.9165078099999999,
         "deep": 0.84963639
       },
       "lthSopr": {
@@ -1072273,7 +1072274,7 @@
         "deep": 0.9868333549964525
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.84977287
       },
       "lthSopr": {
@@ -1072447,7 +1072448,7 @@
         "deep": 0.9868412045908744
       },
       "sthMvrv": {
-        "trigger": 0.91668761,
+        "trigger": 0.9167920700000001,
         "deep": 0.850088695
       },
       "lthSopr": {
@@ -1072621,7 +1072622,7 @@
         "deep": 0.9868912884111536
       },
       "sthMvrv": {
-        "trigger": 0.9167920700000001,
+        "trigger": 0.91707056,
         "deep": 0.8517405
       },
       "lthSopr": {
@@ -1072795,7 +1072796,7 @@
         "deep": 0.9869095392000845
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.852034495
       },
       "lthSopr": {
@@ -1072969,7 +1072970,7 @@
         "deep": 0.986919429675834
       },
       "sthMvrv": {
-        "trigger": 0.91709937,
+        "trigger": 0.917193,
         "deep": 0.85275324
       },
       "lthSopr": {
@@ -1073143,7 +1073144,7 @@
         "deep": 0.9869220626167868
       },
       "sthMvrv": {
-        "trigger": 0.917193,
+        "trigger": 0.9172,
         "deep": 0.8533966000000001
       },
       "lthSopr": {
@@ -1073317,7 +1073318,7 @@
         "deep": 0.9869322710769144
       },
       "sthMvrv": {
-        "trigger": 0.9172,
+        "trigger": 0.91724836,
         "deep": 0.8535415550000001
       },
       "lthSopr": {
@@ -1073491,7 +1073492,7 @@
         "deep": 0.9870201106055969
       },
       "sthMvrv": {
-        "trigger": 0.91724836,
+        "trigger": 0.91738964,
         "deep": 0.85617466
       },
       "lthSopr": {
@@ -1073665,7 +1073666,7 @@
         "deep": 0.9870302613071549
       },
       "sthMvrv": {
-        "trigger": 0.91738964,
+        "trigger": 0.91748835,
         "deep": 0.85695901
       },
       "lthSopr": {
@@ -1073839,7 +1073840,7 @@
         "deep": 0.9870477334280099
       },
       "sthMvrv": {
-        "trigger": 0.91748835,
+        "trigger": 0.9180251,
         "deep": 0.8571924399999999
       },
       "lthSopr": {
@@ -1074013,7 +1074014,7 @@
         "deep": 0.9870477334280099
       },
       "sthMvrv": {
-        "trigger": 0.9180251,
+        "trigger": 0.91846955,
         "deep": 0.857428705
       },
       "lthSopr": {
@@ -1074187,7 +1074188,7 @@
         "deep": 0.9870505101006675
       },
       "sthMvrv": {
-        "trigger": 0.91846955,
+        "trigger": 0.918593,
         "deep": 0.857868355
       },
       "lthSopr": {
@@ -1074361,7 +1074362,7 @@
         "deep": 0.9870857570825006
       },
       "sthMvrv": {
-        "trigger": 0.918593,
+        "trigger": 0.91893759,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1074535,7 +1074536,7 @@
         "deep": 0.9871010231733759
       },
       "sthMvrv": {
-        "trigger": 0.919251,
+        "trigger": 0.91927641,
         "deep": 0.86004358
       },
       "lthSopr": {
@@ -1098199,7 +1098200,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.918972,
+        "trigger": 0.91899741,
         "deep": 0.8614892900000001
       },
       "lthSopr": {
@@ -1098373,7 +1098374,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.918593,
+        "trigger": 0.91893759,
         "deep": 0.8614892900000001
       },
       "lthSopr": {
@@ -1098547,7 +1098548,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.91846955,
+        "trigger": 0.918593,
         "deep": 0.8614892900000001
       },
       "lthSopr": {
@@ -1098721,7 +1098722,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.9180251,
+        "trigger": 0.91846955,
         "deep": 0.8614892900000001
       },
       "lthSopr": {
@@ -1098895,7 +1098896,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.91748835,
+        "trigger": 0.9180251,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099069,7 +1099070,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.91738964,
+        "trigger": 0.91748835,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099243,7 +1099244,7 @@
         "deep": 0.9873719586917012
       },
       "sthMvrv": {
-        "trigger": 0.91724836,
+        "trigger": 0.91738964,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099417,7 +1099418,7 @@
         "deep": 0.9874319481919489
       },
       "sthMvrv": {
-        "trigger": 0.9172,
+        "trigger": 0.91724836,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099591,7 +1099592,7 @@
         "deep": 0.9874589220133543
       },
       "sthMvrv": {
-        "trigger": 0.917193,
+        "trigger": 0.9172,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099765,7 +1099766,7 @@
         "deep": 0.9875957358267876
       },
       "sthMvrv": {
-        "trigger": 0.91709937,
+        "trigger": 0.917193,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1099939,7 +1099940,7 @@
         "deep": 0.9876103624904151
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100113,7 +1100114,7 @@
         "deep": 0.9876334404907707
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100287,7 +1100288,7 @@
         "deep": 0.9877091537844471
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100461,7 +1100462,7 @@
         "deep": 0.9877413230456756
       },
       "sthMvrv": {
-        "trigger": 0.9167920700000001,
+        "trigger": 0.91707056,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100635,7 +1100636,7 @@
         "deep": 0.9877413230456756
       },
       "sthMvrv": {
-        "trigger": 0.91668761,
+        "trigger": 0.9167920700000001,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100809,7 +1100810,7 @@
         "deep": 0.9877413230456756
       },
       "sthMvrv": {
-        "trigger": 0.91668761,
+        "trigger": 0.9167920700000001,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1100983,7 +1100984,7 @@
         "deep": 0.9877413230456756
       },
       "sthMvrv": {
-        "trigger": 0.91668761,
+        "trigger": 0.9167920700000001,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1101157,7 +1101158,7 @@
         "deep": 0.987749646147444
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1101331,7 +1101332,7 @@
         "deep": 0.9877571698252685
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.860487425
       },
       "lthSopr": {
@@ -1101505,7 +1101506,7 @@
         "deep": 0.987808405165743
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.860487425
       },
       "lthSopr": {
@@ -1101679,7 +1101680,7 @@
         "deep": 0.9878832165912802
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.86004358
       },
       "lthSopr": {
@@ -1101853,7 +1101854,7 @@
         "deep": 0.9879094767400294
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102027,7 +1102028,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102201,7 +1102202,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.91629158,
+        "trigger": 0.9165078099999999,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102375,7 +1102376,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.916079,
+        "trigger": 0.91629158,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102549,7 +1102550,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.9157911799999999,
+        "trigger": 0.916079,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102723,7 +1102724,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9157911799999999,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1102897,7 +1102898,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.91560269,
+        "trigger": 0.91567113,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103071,7 +1103072,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103245,7 +1103246,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103419,7 +1103420,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103593,7 +1103594,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103767,7 +1103768,7 @@
         "deep": 0.9880153302501778
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1103941,7 +1103942,7 @@
         "deep": 0.9880304269916084
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1104115,7 +1104116,7 @@
         "deep": 0.9882022184707419
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1104289,7 +1104290,7 @@
         "deep": 0.9882461066217779
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1104463,7 +1104464,7 @@
         "deep": 0.9882461066217779
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1104637,7 +1104638,7 @@
         "deep": 0.9882461066217779
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1104811,7 +1104812,7 @@
         "deep": 0.9882605024290133
       },
       "sthMvrv": {
-        "trigger": 0.91560269,
+        "trigger": 0.91567113,
         "deep": 0.86004358
       },
       "lthSopr": {
@@ -1104985,7 +1104986,7 @@
         "deep": 0.9882835633661671
       },
       "sthMvrv": {
-        "trigger": 0.91567113,
+        "trigger": 0.9157911799999999,
         "deep": 0.860487425
       },
       "lthSopr": {
@@ -1105159,7 +1105160,7 @@
         "deep": 0.9883154244669021
       },
       "sthMvrv": {
-        "trigger": 0.9157911799999999,
+        "trigger": 0.916079,
         "deep": 0.861169815
       },
       "lthSopr": {
@@ -1105333,7 +1105334,7 @@
         "deep": 0.9883590224159857
       },
       "sthMvrv": {
-        "trigger": 0.916079,
+        "trigger": 0.91629158,
         "deep": 0.8614892900000001
       },
       "lthSopr": {
@@ -1105507,7 +1105508,7 @@
         "deep": 0.9883795114132276
       },
       "sthMvrv": {
-        "trigger": 0.91629158,
+        "trigger": 0.9165078099999999,
         "deep": 0.86152316
       },
       "lthSopr": {
@@ -1105681,7 +1105682,7 @@
         "deep": 0.9884584141084752
       },
       "sthMvrv": {
-        "trigger": 0.9165078099999999,
+        "trigger": 0.91668761,
         "deep": 0.862202395
       },
       "lthSopr": {
@@ -1105855,7 +1105856,7 @@
         "deep": 0.9884768271937336
       },
       "sthMvrv": {
-        "trigger": 0.91668761,
+        "trigger": 0.9167920700000001,
         "deep": 0.863165945
       },
       "lthSopr": {
@@ -1106029,7 +1106030,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.9167920700000001,
+        "trigger": 0.91707056,
         "deep": 0.86341616
       },
       "lthSopr": {
@@ -1106203,7 +1106204,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.86405897
       },
       "lthSopr": {
@@ -1106377,7 +1106378,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.91709937,
+        "trigger": 0.917193,
         "deep": 0.86506437
       },
       "lthSopr": {
@@ -1106551,7 +1106552,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.917193,
+        "trigger": 0.9172,
         "deep": 0.86545319
       },
       "lthSopr": {
@@ -1106725,7 +1106726,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.9172,
+        "trigger": 0.91724836,
         "deep": 0.86559531
       },
       "lthSopr": {
@@ -1106899,7 +1106900,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.91724836,
+        "trigger": 0.91738964,
         "deep": 0.865793
       },
       "lthSopr": {
@@ -1107073,7 +1107074,7 @@
         "deep": 0.988536011444415
       },
       "sthMvrv": {
-        "trigger": 0.91738964,
+        "trigger": 0.91748835,
         "deep": 0.86582895
       },
       "lthSopr": {
@@ -1107247,7 +1107248,7 @@
         "deep": 0.9885918520710006
       },
       "sthMvrv": {
-        "trigger": 0.91748835,
+        "trigger": 0.91842965,
         "deep": 0.86599212
       },
       "lthSopr": {
@@ -1107421,7 +1107422,7 @@
         "deep": 0.9886294503933049
       },
       "sthMvrv": {
-        "trigger": 0.91842965,
+        "trigger": 0.918593,
         "deep": 0.86627978
       },
       "lthSopr": {
@@ -1107595,7 +1107596,7 @@
         "deep": 0.9886429722792769
       },
       "sthMvrv": {
-        "trigger": 0.91842965,
+        "trigger": 0.918593,
         "deep": 0.866472385
       },
       "lthSopr": {
@@ -1107769,7 +1107770,7 @@
         "deep": 0.9886807347629782
       },
       "sthMvrv": {
-        "trigger": 0.918593,
+        "trigger": 0.91893759,
         "deep": 0.86657936
       },
       "lthSopr": {
@@ -1107943,7 +1107944,7 @@
         "deep": 0.988701398593334
       },
       "sthMvrv": {
-        "trigger": 0.918972,
+        "trigger": 0.91899741,
         "deep": 0.86701532
       },
       "lthSopr": {
@@ -1118383,7 +1118384,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.918972,
+        "trigger": 0.91899741,
         "deep": 0.8614651050000001
       },
       "lthSopr": {
@@ -1118557,7 +1118558,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.918593,
+        "trigger": 0.91893759,
         "deep": 0.860487425
       },
       "lthSopr": {
@@ -1118731,7 +1118732,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91842965,
+        "trigger": 0.918593,
         "deep": 0.86004358
       },
       "lthSopr": {
@@ -1118905,7 +1118906,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91748835,
+        "trigger": 0.91842965,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1119079,7 +1119080,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91738964,
+        "trigger": 0.91748835,
         "deep": 0.857868355
       },
       "lthSopr": {
@@ -1119253,7 +1119254,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91724836,
+        "trigger": 0.91738964,
         "deep": 0.857428705
       },
       "lthSopr": {
@@ -1119427,7 +1119428,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9172,
+        "trigger": 0.91724836,
         "deep": 0.8571924399999999
       },
       "lthSopr": {
@@ -1119601,7 +1119602,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.917193,
+        "trigger": 0.9172,
         "deep": 0.85695901
       },
       "lthSopr": {
@@ -1119775,7 +1119776,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91709937,
+        "trigger": 0.917193,
         "deep": 0.856170215
       },
       "lthSopr": {
@@ -1119949,7 +1119950,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91707056,
+        "trigger": 0.91709937,
         "deep": 0.8533966000000001
       },
       "lthSopr": {
@@ -1120123,7 +1120124,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9167920700000001,
+        "trigger": 0.91707056,
         "deep": 0.852772735
       },
       "lthSopr": {
@@ -1120297,7 +1120298,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9166724199999999,
+        "trigger": 0.9167920700000001,
         "deep": 0.8525825
       },
       "lthSopr": {
@@ -1120471,7 +1120472,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91629158,
+        "trigger": 0.9166724199999999,
         "deep": 0.8520894999999999
       },
       "lthSopr": {
@@ -1120645,7 +1120646,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.916079,
+        "trigger": 0.91629158,
         "deep": 0.8517825
       },
       "lthSopr": {
@@ -1120819,7 +1120820,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9157883099999999,
+        "trigger": 0.916079,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1120993,7 +1120994,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91560269,
+        "trigger": 0.9157883099999999,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1121167,7 +1121168,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1121341,7 +1121342,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1121515,7 +1121516,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1121689,7 +1121690,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1121863,7 +1121864,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122037,7 +1122038,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122211,7 +1122212,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122385,7 +1122386,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122559,7 +1122560,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122733,7 +1122734,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1122907,7 +1122908,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123081,7 +1123082,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123255,7 +1123256,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123429,7 +1123430,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123603,7 +1123604,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123777,7 +1123778,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1123951,7 +1123952,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9149839000000001,
+        "trigger": 0.915,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124125,7 +1124126,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124299,7 +1124300,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124473,7 +1124474,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915,
+        "trigger": 0.915186,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124647,7 +1124648,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.915186,
+        "trigger": 0.9152,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124821,7 +1124822,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1124995,7 +1124996,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1125169,7 +1125170,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9152,
+        "trigger": 0.91560269,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1125343,7 +1125344,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91560269,
+        "trigger": 0.9157883099999999,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1125517,7 +1125518,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91560269,
+        "trigger": 0.9157883099999999,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1125691,7 +1125692,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9157883099999999,
+        "trigger": 0.916079,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1125865,7 +1125866,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.916079,
+        "trigger": 0.91629158,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1126039,7 +1126040,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.91629158,
+        "trigger": 0.9166724199999999,
         "deep": 0.8512789999999999
       },
       "lthSopr": {
@@ -1126213,7 +1126214,7 @@
         "deep": 0.9887468621254557
       },
       "sthMvrv": {
-        "trigger": 0.9166724199999999,
+        "trigger": 0.91706363,
         "deep": 0.8517825
       },
       "lthSopr": {
@@ -1126387,7 +1126388,7 @@
         "deep": 0.9887822667727546
       },
       "sthMvrv": {
-        "trigger": 0.91706363,
+        "trigger": 0.91709937,
         "deep": 0.8520894999999999
       },
       "lthSopr": {
@@ -1126561,7 +1126562,7 @@
         "deep": 0.9887963430904751
       },
       "sthMvrv": {
-        "trigger": 0.91709937,
+        "trigger": 0.917193,
         "deep": 0.8525825
       },
       "lthSopr": {
@@ -1126735,7 +1126736,7 @@
         "deep": 0.9888002774663337
       },
       "sthMvrv": {
-        "trigger": 0.917193,
+        "trigger": 0.9172,
         "deep": 0.852772735
       },
       "lthSopr": {
@@ -1126909,7 +1126910,7 @@
         "deep": 0.9889204181316673
       },
       "sthMvrv": {
-        "trigger": 0.9172,
+        "trigger": 0.91724836,
         "deep": 0.8533966000000001
       },
       "lthSopr": {
@@ -1127083,7 +1127084,7 @@
         "deep": 0.9889733119004144
       },
       "sthMvrv": {
-        "trigger": 0.91724836,
+        "trigger": 0.91738964,
         "deep": 0.856170215
       },
       "lthSopr": {
@@ -1127257,7 +1127258,7 @@
         "deep": 0.9890245778989596
       },
       "sthMvrv": {
-        "trigger": 0.91738964,
+        "trigger": 0.917865,
         "deep": 0.85695901
       },
       "lthSopr": {
@@ -1127431,7 +1127432,7 @@
         "deep": 0.9890508234893838
       },
       "sthMvrv": {
-        "trigger": 0.917865,
+        "trigger": 0.918458,
         "deep": 0.8571924399999999
       },
       "lthSopr": {
@@ -1127605,7 +1127606,7 @@
         "deep": 0.9890543947362649
       },
       "sthMvrv": {
-        "trigger": 0.918458,
+        "trigger": 0.918593,
         "deep": 0.857428705
       },
       "lthSopr": {
@@ -1127779,7 +1127780,7 @@
         "deep": 0.9890715194928339
       },
       "sthMvrv": {
-        "trigger": 0.918593,
+        "trigger": 0.91893759,
         "deep": 0.857868355
       },
       "lthSopr": {
@@ -1127953,7 +1127954,7 @@
         "deep": 0.989083929656167
       },
       "sthMvrv": {
-        "trigger": 0.918972,
+        "trigger": 0.91899741,
         "deep": 0.85958433
       },
       "lthSopr": {
@@ -1161618,14 +1161619,14 @@
     "priceMa200wRatio": 0.8688772385621425,
     "priceRealizedRatio": 1.1207339808639853,
     "reserveRisk": 0.0004387329,
-    "lthMvrv": 1.232764,
+    "lthMvrv": 1.2335,
     "lthSopr": 1.1489,
     "lthSoprMa3": 0.945966666666667,
     "mvrvZscore": 0.2073,
     "nupl": 0.1081,
     "sthSopr": 0.9942,
     "sthSoprMa3": 0.9951666666666671,
-    "sthMvrv": 0.826203,
+    "sthMvrv": 0.826,
     "puellMultiple": 0.7316,
     "signalPriceMa200w": true,
     "signalPriceRealized": false,
@@ -1162830,21 +1162831,21 @@
   {
     "d": "2026-12-05",
     "unixTs": 1796428800,
-    "btcPrice": 45022.63,
-    "ma200w": 68444.44826350673,
+    "btcPrice": 43136.53,
+    "ma200w": 68443.101049221,
     "realizedPrice": 52183.37,
-    "priceMa200wRatio": 0.6577981288806035,
-    "priceRealizedRatio": 0.8627773560810655,
+    "priceMa200wRatio": 0.6302538800656953,
+    "priceRealizedRatio": 0.826633657427644,
     "reserveRisk": 0.0003362502,
-    "lthMvrv": 0.926272,
-    "lthSopr": 0.7982540781737788,
-    "lthSoprMa3": 0.8123093463358413,
-    "mvrvZscore": -0.23378149178942859,
-    "nupl": -0.15904757229864197,
-    "sthSopr": 0.923968877326589,
-    "sthSoprMa3": 0.9390882304287084,
-    "sthMvrv": 0.653523,
-    "puellMultiple": 0.564620313473986,
+    "lthMvrv": 0.885184,
+    "lthSopr": 0.8067746719237788,
+    "lthSoprMa3": 0.8151495442525079,
+    "mvrvZscore": -0.29536048502122164,
+    "nupl": -0.20972572434546777,
+    "sthSopr": 0.9142341023265891,
+    "sthSoprMa3": 0.9358433054287083,
+    "sthMvrv": 0.630401,
+    "puellMultiple": 0.5410021477664172,
     "signalPriceMa200w": true,
     "signalPriceRealized": true,
     "signalReserveRisk": true,
@@ -1162872,8 +1162873,8 @@
     "scoreReserveRisk": 2,
     "scoreReserveRiskV4": 1,
     "scoreReserveRiskPrimary": 2,
-    "scoreReserveRiskReplacement": 1,
-    "scoreLthMvrv": 1,
+    "scoreReserveRiskReplacement": 2,
+    "scoreLthMvrv": 2,
     "scoreLthSopr": 2,
     "scoreMvrvZscore": 1,
     "scoreMvrvZscoreCore": 1,
@@ -1162893,28 +1162894,28 @@
     "maxValuationScore": 8,
     "triggerScore": 2,
     "maxTriggerScore": 2,
-    "confirmationScore": 3,
+    "confirmationScore": 4,
     "maxConfirmationScore": 4,
     "auxiliaryScore": 2,
     "maxAuxiliaryScore": 2,
-    "totalScoreV4": 11,
+    "totalScoreV4": 12,
     "maxTotalScoreV4": 14,
     "totalScoreV4Min3d": 5.0,
     "signalConfirmed3dV4": false,
-    "signalBandV4": "accumulate",
+    "signalBandV4": "extreme_bottom",
     "valuationScoreV6": 6,
     "maxValuationScoreV6": 8,
     "triggerScoreV6": 2,
     "maxTriggerScoreV6": 2,
-    "confirmationScoreV6": 3,
+    "confirmationScoreV6": 4,
     "maxConfirmationScoreV6": 4,
-    "totalScoreV6": 11,
+    "totalScoreV6": 12,
     "maxTotalScoreV6": 14,
     "totalScoreV6Min3d": 6.0,
     "signalConfirmed3dV6": false,
-    "signalBandV6": "accumulate",
-    "signalConfidence": 0.7875,
-    "signalConfidenceV6": 0.7929,
+    "signalBandV6": "extreme_bottom",
+    "signalConfidence": 0.8232,
+    "signalConfidenceV6": 0.8286,
     "dataFreshnessScore": 0.9821428571428572,
     "dataFreshnessScoreV6": 1.0,
     "thresholds": {
