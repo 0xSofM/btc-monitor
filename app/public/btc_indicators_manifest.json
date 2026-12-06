@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:23:55.229801+00:00",
+  "generatedAt": "2026-12-06T20:25:29.793968+00:00",
   "latestDate": "2026-12-06",
-  "lastUpdated": "2026-12-06T07:23:55.204661+00:00",
+  "lastUpdated": "2026-12-06T20:25:29.764482+00:00",
   "historyRows": 6549,
   "historyLightRows": 924,
   "historyFiles": {
@@ -160,7 +160,7 @@
   },
   "reserveRiskHealth": {
     "primaryStatus": "healthy",
-    "primaryLatestNonNullDate": "2026-12-04",
+    "primaryLatestNonNullDate": "2026-12-05",
     "primaryTrailingNullDays": 0,
     "sourceMode": null
   },
@@ -192,7 +192,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6549,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-06",
       "latestNonNullDate": "2026-12-06",
       "status": "healthy"
@@ -248,9 +248,9 @@
     "reserve_risk": {
       "source": "https://bitcoin-data.com/v1/reserve-risk + legacy_bridge(https://charts.bgeometrics.com/files/reserve_risk.json < 2022-12-06)",
       "rows": 6549,
-      "nonNullRows": 5451,
+      "nonNullRows": 5452,
       "latestDate": "2026-12-06",
-      "latestNonNullDate": "2026-12-04",
+      "latestNonNullDate": "2026-12-05",
       "status": "healthy"
     }
   },
@@ -259,7 +259,7 @@
       "btcPrice": 0.0,
       "ma200w": 0.0,
       "realizedPrice": 1.0,
-      "reserveRisk": 2.0,
+      "reserveRisk": 1.0,
       "lthMvrv": 0.0,
       "lthSopr": 0.0,
       "mvrvZscore": 0.0,
@@ -389,11 +389,11 @@
     "officialHistoryRows": 121,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.1349,
+    "mnav": 1.0593,
     "band": "low_premium",
     "riskFlag": "normal",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-04T21:00:00",
-    "btcTimestamp": "2026-12-06T07:23:00"
+    "btcTimestamp": "2026-12-06T20:25:00"
   }
 }
