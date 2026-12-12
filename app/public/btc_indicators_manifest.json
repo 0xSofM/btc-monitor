@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T05:48:10.102302+00:00",
+  "generatedAt": "2026-12-12T22:00:25.381455+00:00",
   "latestDate": "2026-12-12",
-  "lastUpdated": "2026-12-12T05:48:10.081053+00:00",
+  "lastUpdated": "2026-12-12T22:00:25.361214+00:00",
   "historyRows": 6555,
   "historyLightRows": 924,
   "historyFiles": {
@@ -166,7 +166,7 @@
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats)",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
       "rows": 6555,
       "nonNullRows": 5250,
       "latestDate": "2026-12-12",
@@ -192,7 +192,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6555,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-12",
       "latestNonNullDate": "2026-12-12",
       "status": "healthy"
@@ -389,11 +389,11 @@
     "officialHistoryRows": 126,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 0.9942,
+    "mnav": 0.9838,
     "band": "discount",
     "riskFlag": "stress",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-11T21:00:00",
-    "btcTimestamp": "2026-12-12T05:48:00"
+    "btcTimestamp": "2026-12-12T22:00:00"
   }
 }
