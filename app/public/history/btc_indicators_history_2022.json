@@ -62135,87 +62135,87 @@
     "priceMa200wRatio": 0.6917587221156648,
     "priceRealizedRatio": 0.8398757728123999,
     "reserveRisk": 0.000832,
-    "lthMvrv": 0.8278,
-    "lthSopr": 0.6234012976,
-    "lthSoprMa3": 0.5797928506875546,
-    "mvrvZscore": -0.2248,
+    "lthMvrv": 0.824143,
+    "lthSopr": 0.5662717989055875,
+    "lthSoprMa3": 0.5607496844560838,
+    "mvrvZscore": null,
     "nupl": null,
-    "sthSopr": 0.9824809147,
-    "sthSoprMa3": 0.9891434014414789,
-    "sthMvrv": 0.9018,
+    "sthSopr": 0.9916072649374058,
+    "sthSoprMa3": 0.9921855181872807,
+    "sthMvrv": 0.91618,
     "puellMultiple": 0.5723428571,
     "signalPriceMa200w": true,
     "signalPriceRealized": true,
     "signalReserveRisk": true,
-    "signalSthSopr": true,
+    "signalSthSopr": false,
     "signalSthMvrv": false,
-    "signalSthGroup": true,
-    "signalReserveRiskV4": true,
-    "signalMvrvZscoreCore": true,
+    "signalSthGroup": false,
+    "signalReserveRiskV4": false,
+    "signalMvrvZscoreCore": false,
     "signalNupl": false,
     "signalNuplCore": false,
-    "signalValuationBlendV6": true,
+    "signalValuationBlendV6": false,
     "signalLthMvrv": true,
     "signalLthSopr": true,
-    "signalSthSoprTrigger": true,
-    "signalSthSoprAux": true,
+    "signalSthSoprTrigger": false,
+    "signalSthSoprAux": false,
     "signalPuell": true,
-    "signalCount": 5,
+    "signalCount": 4,
     "activeIndicatorCount": 5,
-    "signalCountV4": 6,
-    "activeIndicatorCountV4": 7,
-    "signalCountV6": 6,
+    "signalCountV4": 5,
+    "activeIndicatorCountV4": 6,
+    "signalCountV6": 4,
     "activeIndicatorCountV6": 8,
     "scorePriceMa200w": 2,
     "scorePriceRealized": 2,
     "scoreReserveRisk": 2,
-    "scoreReserveRiskV4": 1,
+    "scoreReserveRiskV4": 0,
     "scoreReserveRiskPrimary": 2,
     "scoreReserveRiskReplacement": 2,
     "scoreLthMvrv": 2,
     "scoreLthSopr": 2,
-    "scoreMvrvZscore": 1,
-    "scoreMvrvZscoreCore": 1,
+    "scoreMvrvZscore": 0,
+    "scoreMvrvZscoreCore": 0,
     "scoreNupl": 0,
     "scoreNuplCore": 0,
-    "valuationBlendScoreV6": 1,
-    "scoreSthSopr": 1,
+    "valuationBlendScoreV6": 0,
+    "scoreSthSopr": 0,
     "scoreSthMvrv": 0,
-    "scoreSthGroup": 1,
+    "scoreSthGroup": 0,
     "scorePuell": 1,
-    "signalScoreV2": 8,
+    "signalScoreV2": 7,
     "maxSignalScoreV2": 10,
     "signalScoreV2Min3d": 7.0,
     "signalConfirmed3d": true,
     "signalBandV2": "accumulate",
-    "valuationScore": 6,
-    "maxValuationScore": 8,
-    "triggerScore": 1,
+    "valuationScore": 5,
+    "maxValuationScore": 6,
+    "triggerScore": 0,
     "maxTriggerScore": 2,
     "confirmationScore": 4,
     "maxConfirmationScore": 4,
-    "auxiliaryScore": 1,
+    "auxiliaryScore": 0,
     "maxAuxiliaryScore": 2,
-    "totalScoreV4": 11,
-    "maxTotalScoreV4": 14,
+    "totalScoreV4": 9,
+    "maxTotalScoreV4": 12,
     "totalScoreV4Min3d": 9.0,
     "signalConfirmed3dV4": true,
     "signalBandV4": "accumulate",
-    "valuationScoreV6": 4,
+    "valuationScoreV6": 3,
     "maxValuationScoreV6": 8,
-    "triggerScoreV6": 1,
+    "triggerScoreV6": 0,
     "maxTriggerScoreV6": 2,
     "confirmationScoreV6": 4,
     "maxConfirmationScoreV6": 4,
-    "totalScoreV6": 9,
+    "totalScoreV6": 7,
     "maxTotalScoreV6": 14,
     "totalScoreV6Min3d": 7.0,
     "signalConfirmed3dV6": false,
-    "signalBandV6": "accumulate",
-    "signalConfidence": 0.8929,
-    "signalConfidenceV6": 0.6839,
-    "dataFreshnessScore": 1.0,
-    "dataFreshnessScoreV6": 0.875,
+    "signalBandV6": "focus",
+    "signalConfidence": 0.5875,
+    "signalConfidenceV6": 0.325,
+    "dataFreshnessScore": 0.875,
+    "dataFreshnessScoreV6": 0.75,
     "thresholds": {
       "reserveRisk": {
         "trigger": 0.00173,
@@ -62249,11 +62249,11 @@
     "signalsV6": {
       "priceMa200w": true,
       "priceRealized": true,
-      "mvrvZscore": true,
+      "mvrvZscore": false,
       "nupl": false,
-      "valuationBlend": true,
+      "valuationBlend": false,
       "sthMvrv": false,
-      "sthSoprTrigger": true,
+      "sthSoprTrigger": false,
       "lthMvrv": true,
       "lthSopr": true,
       "puell": true
@@ -62265,12 +62265,13 @@
     "reserveRiskLagDays": 0,
     "reserveRiskPrimaryLagDays": -1461,
     "reserveRiskReplacementLagDays": 0,
-    "reserveRiskSourceModeV4": "compat_mvrv_zscore",
+    "reserveRiskSourceModeV4": "inactive",
     "reserveRiskSoftFallbackActive": false,
     "reserveRiskFallbackLagDaysV4": null,
-    "fallbackMode": "none",
-    "fallbackModeV6": "none",
+    "fallbackMode": "mvrv_zscore_inactive",
+    "fallbackModeV6": "valuation_metrics_inactive",
     "staleIndicators": [
+      "mvrvZscore",
       "nupl"
     ],
     "indicatorSet": "core8_bottom_independent_valuation_current",
@@ -62283,7 +62284,7 @@
       "reserve_risk": "2022-12-18",
       "lth_mvrv": "2022-12-18",
       "lth_sopr": "2022-12-18",
-      "mvrv_zscore": "2022-12-18",
+      "mvrv_zscore": null,
       "nupl": null,
       "sth_sopr": "2022-12-18",
       "sth_mvrv": "2022-12-18",
@@ -62295,7 +62296,7 @@
       "reserveRisk": "2022-12-18",
       "lthMvrv": "2022-12-18",
       "lthSopr": "2022-12-18",
-      "mvrvZscore": "2022-12-18",
+      "mvrvZscore": null,
       "nupl": null,
       "sthSopr": "2022-12-18",
       "sthMvrv": "2022-12-18",
@@ -62313,11 +62314,11 @@
     "reserveRisk": 0.0004205193,
     "lthMvrv": 0.8112,
     "lthSopr": 0.5133864936,
-    "lthSoprMa3": 0.5649588966497477,
+    "lthSoprMa3": 0.545915730418277,
     "mvrvZscore": -0.2474,
     "nupl": -0.2123,
     "sthSopr": 0.9106092211,
-    "sthSoprMa3": 0.9607490552249378,
+    "sthSoprMa3": 0.9637911719707398,
     "sthMvrv": 0.8841,
     "puellMultiple": 0.5295,
     "signalPriceMa200w": true,
@@ -62398,7 +62399,7 @@
         "deep": 0.0011558
       },
       "sthSopr": {
-        "trigger": 0.9896241080019466,
+        "trigger": 0.9896571300851402,
         "deep": 0.9818655100244471
       },
       "sthMvrv": {
@@ -62487,11 +62488,11 @@
     "reserveRisk": 0.0004331589,
     "lthMvrv": 0.8338,
     "lthSopr": 0.4816917027,
-    "lthSoprMa3": 0.5394931646333335,
+    "lthSoprMa3": 0.5204499984018627,
     "mvrvZscore": -0.2136,
     "nupl": -0.179,
     "sthSopr": 0.9911261353,
-    "sthSoprMa3": 0.9614054237000006,
+    "sthSoprMa3": 0.9644475404458026,
     "sthMvrv": 0.9082,
     "puellMultiple": 0.5489,
     "signalPriceMa200w": true,
@@ -62535,7 +62536,7 @@
     "scorePuell": 1,
     "signalScoreV2": 9,
     "maxSignalScoreV2": 10,
-    "signalScoreV2Min3d": 8.0,
+    "signalScoreV2Min3d": 7.0,
     "signalConfirmed3d": true,
     "signalBandV2": "extreme_bottom",
     "valuationScore": 6,
@@ -62548,7 +62549,7 @@
     "maxAuxiliaryScore": 2,
     "totalScoreV4": 12,
     "maxTotalScoreV4": 14,
-    "totalScoreV4Min3d": 11.0,
+    "totalScoreV4Min3d": 9.0,
     "signalConfirmed3dV4": true,
     "signalBandV4": "extreme_bottom",
     "valuationScoreV6": 6,
@@ -62559,11 +62560,11 @@
     "maxConfirmationScoreV6": 4,
     "totalScoreV6": 12,
     "maxTotalScoreV6": 14,
-    "totalScoreV6Min3d": 9.0,
-    "signalConfirmed3dV6": true,
+    "totalScoreV6Min3d": 7.0,
+    "signalConfirmed3dV6": false,
     "signalBandV6": "extreme_bottom",
     "signalConfidence": 0.9286,
-    "signalConfidenceV6": 0.9286,
+    "signalConfidenceV6": 0.8286,
     "dataFreshnessScore": 1.0,
     "dataFreshnessScoreV6": 1.0,
     "thresholds": {
@@ -62572,7 +62573,7 @@
         "deep": 0.001154
       },
       "sthSopr": {
-        "trigger": 0.9896241080019466,
+        "trigger": 0.9896571300851402,
         "deep": 0.9818655100244471
       },
       "sthMvrv": {
@@ -62746,7 +62747,7 @@
         "deep": 0.0011537000000000001
       },
       "sthSopr": {
-        "trigger": 0.9896241080019466,
+        "trigger": 0.9896571300851402,
         "deep": 0.98174836247392
       },
       "sthMvrv": {
@@ -62920,7 +62921,7 @@
         "deep": 0.0011507
       },
       "sthSopr": {
-        "trigger": 0.9895788314362747,
+        "trigger": 0.9896241080019466,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63094,7 +63095,7 @@
         "deep": 0.001148
       },
       "sthSopr": {
-        "trigger": 0.9895788314362747,
+        "trigger": 0.9896241080019466,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63268,7 +63269,7 @@
         "deep": 0.0011478999999999999
       },
       "sthSopr": {
-        "trigger": 0.989577130905473,
+        "trigger": 0.9895788314362747,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63442,7 +63443,7 @@
         "deep": 0.0011469
       },
       "sthSopr": {
-        "trigger": 0.9895730182765533,
+        "trigger": 0.989577130905473,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63616,7 +63617,7 @@
         "deep": 0.0011459
       },
       "sthSopr": {
-        "trigger": 0.9895401618042053,
+        "trigger": 0.9895730182765533,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63709,7 +63710,7 @@
     "mvrvZscore": -0.2239,
     "nupl": -0.1888,
     "sthSopr": 0.9943812629,
-    "sthSoprMa3": 0.9939209243000007,
+    "sthSoprMa3": 0.9939209243000006,
     "sthMvrv": 0.9071,
     "puellMultiple": 0.4629,
     "signalPriceMa200w": true,
@@ -63790,7 +63791,7 @@
         "deep": 0.001145
       },
       "sthSopr": {
-        "trigger": 0.9895730182765533,
+        "trigger": 0.989577130905473,
         "deep": 0.9816697721623754
       },
       "sthMvrv": {
@@ -63964,7 +63965,7 @@
         "deep": 0.001145
       },
       "sthSopr": {
-        "trigger": 0.989577130905473,
+        "trigger": 0.9895788314362747,
         "deep": 0.98174836247392
       },
       "sthMvrv": {
@@ -64138,7 +64139,7 @@
         "deep": 0.0011449
       },
       "sthSopr": {
-        "trigger": 0.9895788314362747,
+        "trigger": 0.9896241080019466,
         "deep": 0.9818655100244471
       },
       "sthMvrv": {
@@ -64312,7 +64313,7 @@
         "deep": 0.0011439
       },
       "sthSopr": {
-        "trigger": 0.9896241080019466,
+        "trigger": 0.9896571300851402,
         "deep": 0.9818720235258361
       },
       "sthMvrv": {
@@ -64405,7 +64406,7 @@
     "mvrvZscore": -0.2295,
     "nupl": -0.1956,
     "sthSopr": 0.9887538812,
-    "sthSoprMa3": 0.9895467454000006,
+    "sthSoprMa3": 0.9895467454000005,
     "sthMvrv": 0.9043,
     "puellMultiple": 0.6256,
     "signalPriceMa200w": true,
@@ -64486,7 +64487,7 @@
         "deep": 0.0011426
       },
       "sthSopr": {
-        "trigger": 0.9896571300851402,
+        "trigger": 0.9896655748910952,
         "deep": 0.9818720235258361
       },
       "sthMvrv": {

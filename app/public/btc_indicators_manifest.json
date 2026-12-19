@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T05:00:48.329256+00:00",
+  "generatedAt": "2026-12-19T11:56:13.451666+00:00",
   "latestDate": "2026-12-19",
-  "lastUpdated": "2026-12-19T05:00:48.310091+00:00",
+  "lastUpdated": "2026-12-19T11:56:13.434648+00:00",
   "historyRows": 6562,
   "historyLightRows": 924,
   "historyFiles": {
@@ -111,7 +111,7 @@
   "thresholdVersion": "v4_dynamic",
   "activeIndicatorCountV6": 8,
   "maxTotalScoreV6": 14,
-  "totalScoreV6": 10,
+  "totalScoreV6": 9,
   "dynamicThresholds": {
     "reserveRisk": {
       "trigger": 0.00059113972,
@@ -123,8 +123,8 @@
       "deepQuantile": 0.1
     },
     "sthSopr": {
-      "trigger": 0.9964744949236674,
-      "deep": 0.9914198412120007,
+      "trigger": 0.9964744949236671,
+      "deep": 0.9914198412120004,
       "method": "rolling_quantile_no_lookahead",
       "windowDays": 1460,
       "minHistoryDays": 365,
@@ -166,7 +166,7 @@
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats)",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
       "rows": 6562,
       "nonNullRows": 5257,
       "latestDate": "2026-12-19",
@@ -184,15 +184,15 @@
     "lth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/lth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
       "rows": 6562,
-      "nonNullRows": 5099,
+      "nonNullRows": 5100,
       "latestDate": "2026-12-19",
-      "latestNonNullDate": "2026-12-18",
+      "latestNonNullDate": "2026-12-19",
       "status": "healthy"
     },
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6562,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-19",
       "latestNonNullDate": "2026-12-19",
       "status": "healthy"
@@ -208,25 +208,25 @@
     "sth_sopr": {
       "source": "https://charts.bgeometrics.com/files/sth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/realised/sthsopr_indicator/sthsopr_indicator_light.html",
       "rows": 6562,
-      "nonNullRows": 6561,
+      "nonNullRows": 6562,
       "latestDate": "2026-12-19",
-      "latestNonNullDate": "2026-12-18",
+      "latestNonNullDate": "2026-12-19",
       "status": "healthy"
     },
     "sth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/sth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_sth/mvrv_sth_light.html",
       "rows": 6562,
-      "nonNullRows": 5099,
+      "nonNullRows": 5100,
       "latestDate": "2026-12-19",
-      "latestNonNullDate": "2026-12-18",
+      "latestNonNullDate": "2026-12-19",
       "status": "healthy"
     },
     "lth_sopr": {
       "source": "https://charts.bgeometrics.com/files/lth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
       "rows": 6562,
-      "nonNullRows": 5099,
+      "nonNullRows": 5100,
       "latestDate": "2026-12-19",
-      "latestNonNullDate": "2026-12-18",
+      "latestNonNullDate": "2026-12-19",
       "status": "healthy"
     },
     "puell_multiple": {
@@ -260,19 +260,19 @@
       "ma200w": 0.0,
       "realizedPrice": 1.0,
       "reserveRisk": 1.0,
-      "lthMvrv": 1.0,
-      "lthSopr": 1.0,
+      "lthMvrv": 0.0,
+      "lthSopr": 0.0,
       "mvrvZscore": 0.0,
       "nupl": 0.0,
-      "sthSopr": 1.0,
-      "sthMvrv": 1.0,
+      "sthSopr": 0.0,
+      "sthMvrv": 0.0,
       "puell": 0.0
     },
     "staleIndicators": [],
     "inactiveIndicators": [],
     "fallbackModeV6": "none",
-    "dataFreshnessScoreV6": 0.9285714285714286,
-    "signalConfidenceV6": 0.8357
+    "dataFreshnessScoreV6": 1.0,
+    "signalConfidenceV6": 0.8214
   },
   "schemaContract": {
     "canonicalModel": "core8_independent_valuation",
@@ -389,11 +389,11 @@
     "officialHistoryRows": 131,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 0.9963,
+    "mnav": 0.9881,
     "band": "discount",
     "riskFlag": "stress",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-18T21:00:00",
-    "btcTimestamp": "2026-12-19T05:00:00"
+    "btcTimestamp": "2026-12-19T11:56:00"
   }
 }
