@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T04:52:20.140496+00:00",
+  "generatedAt": "2026-12-20T12:02:47.036144+00:00",
   "latestDate": "2026-12-20",
-  "lastUpdated": "2026-12-20T04:52:20.126796+00:00",
+  "lastUpdated": "2026-12-20T12:02:47.006355+00:00",
   "historyRows": 6563,
   "historyLightRows": 924,
   "historyFiles": {
@@ -123,8 +123,8 @@
       "deepQuantile": 0.1
     },
     "sthSopr": {
-      "trigger": 0.9964744949236671,
-      "deep": 0.9914198412120004,
+      "trigger": 0.9964744949236674,
+      "deep": 0.9914198412120007,
       "method": "rolling_quantile_no_lookahead",
       "windowDays": 1460,
       "minHistoryDays": 365,
@@ -166,7 +166,7 @@
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats)",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
       "rows": 6563,
       "nonNullRows": 5258,
       "latestDate": "2026-12-20",
@@ -184,15 +184,15 @@
     "lth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/lth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
       "rows": 6563,
-      "nonNullRows": 5100,
+      "nonNullRows": 5101,
       "latestDate": "2026-12-20",
-      "latestNonNullDate": "2026-12-19",
+      "latestNonNullDate": "2026-12-20",
       "status": "healthy"
     },
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6563,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-20",
       "latestNonNullDate": "2026-12-20",
       "status": "healthy"
@@ -208,25 +208,25 @@
     "sth_sopr": {
       "source": "https://charts.bgeometrics.com/files/sth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/realised/sthsopr_indicator/sthsopr_indicator_light.html",
       "rows": 6563,
-      "nonNullRows": 6562,
+      "nonNullRows": 6563,
       "latestDate": "2026-12-20",
-      "latestNonNullDate": "2026-12-19",
+      "latestNonNullDate": "2026-12-20",
       "status": "healthy"
     },
     "sth_mvrv": {
       "source": "https://charts.bgeometrics.com/files/sth_mvrv.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_sth/mvrv_sth_light.html",
       "rows": 6563,
-      "nonNullRows": 5100,
+      "nonNullRows": 5101,
       "latestDate": "2026-12-20",
-      "latestNonNullDate": "2026-12-19",
+      "latestNonNullDate": "2026-12-20",
       "status": "healthy"
     },
     "lth_sopr": {
       "source": "https://charts.bgeometrics.com/files/lth_sopr.json + https://charts-cdn.checkonchain.com/btconchain/unrealised/mvrv_lth/mvrv_lth_light.html",
       "rows": 6563,
-      "nonNullRows": 5100,
+      "nonNullRows": 5101,
       "latestDate": "2026-12-20",
-      "latestNonNullDate": "2026-12-19",
+      "latestNonNullDate": "2026-12-20",
       "status": "healthy"
     },
     "puell_multiple": {
@@ -260,19 +260,19 @@
       "ma200w": 0.0,
       "realizedPrice": 1.0,
       "reserveRisk": 1.0,
-      "lthMvrv": 1.0,
-      "lthSopr": 1.0,
+      "lthMvrv": 0.0,
+      "lthSopr": 0.0,
       "mvrvZscore": 0.0,
       "nupl": 0.0,
-      "sthSopr": 1.0,
-      "sthMvrv": 1.0,
+      "sthSopr": 0.0,
+      "sthMvrv": 0.0,
       "puell": 0.0
     },
     "staleIndicators": [],
     "inactiveIndicators": [],
     "fallbackModeV6": "none",
-    "dataFreshnessScoreV6": 0.9285714285714286,
-    "signalConfidenceV6": 0.8
+    "dataFreshnessScoreV6": 1.0,
+    "signalConfidenceV6": 0.8214
   },
   "schemaContract": {
     "canonicalModel": "core8_independent_valuation",
@@ -389,11 +389,11 @@
     "officialHistoryRows": 131,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0037,
+    "mnav": 1.0044,
     "band": "low_premium",
     "riskFlag": "normal",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-18T21:00:00",
-    "btcTimestamp": "2026-12-20T04:52:00"
+    "btcTimestamp": "2026-12-20T12:02:00"
   }
 }
