@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:02:47.036144+00:00",
+  "generatedAt": "2026-12-20T17:15:44.852399+00:00",
   "latestDate": "2026-12-20",
-  "lastUpdated": "2026-12-20T12:02:47.006355+00:00",
+  "lastUpdated": "2026-12-20T17:15:44.835632+00:00",
   "historyRows": 6563,
   "historyLightRows": 924,
   "historyFiles": {
@@ -389,11 +389,11 @@
     "officialHistoryRows": 131,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0044,
-    "band": "low_premium",
-    "riskFlag": "normal",
+    "mnav": 0.9961,
+    "band": "discount",
+    "riskFlag": "stress",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-18T21:00:00",
-    "btcTimestamp": "2026-12-20T12:02:00"
+    "btcTimestamp": "2026-12-20T17:15:00"
   }
 }
