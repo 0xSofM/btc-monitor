@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T13:54:54.694785+00:00",
+  "generatedAt": "2026-12-22T22:59:52.065278+00:00",
   "latestDate": "2026-12-22",
-  "lastUpdated": "2026-12-22T13:54:54.664516+00:00",
+  "lastUpdated": "2026-12-22T22:59:52.043078+00:00",
   "historyRows": 6565,
   "historyLightRows": 924,
   "historyFiles": {
@@ -384,16 +384,16 @@
     "source": "strategy_official_api",
     "formula": "enterpriseValueUsd / btcReserveUsd",
     "latestDate": "2026-12-22",
-    "historyStartDate": "2024-12-31",
-    "historyRows": 551,
-    "officialHistoryRows": 132,
+    "historyStartDate": "2020-08-11",
+    "historyRows": 1549,
+    "officialHistoryRows": 1494,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0207,
-    "band": "low_premium",
-    "riskFlag": "normal",
+    "mnav": 0.9821,
+    "band": "discount",
+    "riskFlag": "stress",
     "isStale": false,
-    "mstrTimestampUtc": "2026-12-21T21:00:00",
-    "btcTimestamp": "2026-12-22T13:54:00"
+    "mstrTimestampUtc": "2026-12-22T21:00:00",
+    "btcTimestamp": "2026-12-22T22:59:00"
   }
 }
