@@ -14446,20 +14446,20 @@
   },
   {
     "d": "2026-12-24",
-    "generatedAt": "2026-12-24T05:58:02.085493+00:00",
-    "mnav": 1.0016,
-    "mnavBand": "low_premium",
-    "riskFlag": "normal",
+    "generatedAt": "2026-12-24T13:43:45.687229+00:00",
+    "mnav": 0.9844,
+    "mnavBand": "discount",
+    "riskFlag": "stress",
     "enterpriseValueUsdM": 40899.0,
-    "btcReserveUsdM": 40835.0,
+    "btcReserveUsdM": 41546.0,
     "marketCapUsdM": 27681.0,
-    "equityPremium": 0.6779,
+    "equityPremium": 0.6663,
     "mstrPrice": 61.41,
-    "btcPrice": 47760.0,
+    "btcPrice": 48592.0,
     "btcHoldings": 855000.0,
     "satsPerShare": 178016.3926,
     "mstrTimestampUtc": "2026-12-23T21:00:00",
-    "btcTimestamp": "2026-12-24T05:57:00",
+    "btcTimestamp": "2026-12-24T13:43:00",
     "source": "strategy_official_api"
   }
 ]
