@@ -14446,20 +14446,29 @@
   },
   {
     "d": "2026-12-24",
-    "generatedAt": "2026-12-24T22:49:09.125780+00:00",
-    "mnav": 1.0273,
+    "mnav": 1.03,
+    "mnavBand": "low_premium",
+    "riskFlag": "normal",
+    "source": "strategy_official_timeseries",
+    "sourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
+    "observationType": "official_daily_close"
+  },
+  {
+    "d": "2026-12-25",
+    "generatedAt": "2026-12-25T05:52:49.588363+00:00",
+    "mnav": 1.01,
     "mnavBand": "low_premium",
     "riskFlag": "normal",
     "enterpriseValueUsdM": 42923.0,
-    "btcReserveUsdM": 41783.0,
+    "btcReserveUsdM": 42499.0,
     "marketCapUsdM": 29705.0,
-    "equityPremium": 0.7109,
+    "equityPremium": 0.699,
     "mstrPrice": 65.9,
-    "btcPrice": 48869.0,
+    "btcPrice": 49707.0,
     "btcHoldings": 855000.0,
     "satsPerShare": 178016.3926,
     "mstrTimestampUtc": "2026-12-24T18:00:00",
-    "btcTimestamp": "2026-12-24T22:48:00",
+    "btcTimestamp": "2026-12-25T05:52:00",
     "source": "strategy_official_api"
   }
 ]
