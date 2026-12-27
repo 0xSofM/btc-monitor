@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T05:35:45.979658+00:00",
+  "generatedAt": "2026-12-27T13:04:14.681149+00:00",
   "latestDate": "2026-12-27",
-  "lastUpdated": "2026-12-27T05:35:45.953623+00:00",
+  "lastUpdated": "2026-12-27T13:04:14.661648+00:00",
   "historyRows": 6570,
   "historyLightRows": 924,
   "historyFiles": {
@@ -111,7 +111,7 @@
   "thresholdVersion": "v4_dynamic",
   "activeIndicatorCountV6": 8,
   "maxTotalScoreV6": 14,
-  "totalScoreV6": 9,
+  "totalScoreV6": 8,
   "dynamicThresholds": {
     "reserveRisk": {
       "trigger": 0.00059113972,
@@ -143,7 +143,7 @@
       "deepQuantile": 0.135
     },
     "lthSopr": {
-      "trigger": 0.9732626587933335,
+      "trigger": 0.9747466666666668,
       "deep": 0.8206466414866669,
       "method": "rolling_quantile_no_lookahead",
       "windowDays": 1460,
@@ -166,7 +166,7 @@
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats)",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
       "rows": 6570,
       "nonNullRows": 5265,
       "latestDate": "2026-12-27",
@@ -192,7 +192,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6570,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2026-12-27",
       "latestNonNullDate": "2026-12-27",
       "status": "healthy"
@@ -272,7 +272,7 @@
     "inactiveIndicators": [],
     "fallbackModeV6": "none",
     "dataFreshnessScoreV6": 1.0,
-    "signalConfidenceV6": 0.7214
+    "signalConfidenceV6": 0.6857
   },
   "schemaContract": {
     "canonicalModel": "core8_independent_valuation",
@@ -389,11 +389,11 @@
     "officialHistoryRows": 1496,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 1.0203,
+    "mnav": 1.0084,
     "band": "low_premium",
     "riskFlag": "normal",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-24T18:00:00",
-    "btcTimestamp": "2026-12-27T05:35:00"
+    "btcTimestamp": "2026-12-27T13:04:00"
   }
 }

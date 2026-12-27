@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:35:48.953876+00:00",
+  "generatedAt": "2026-12-27T13:04:17.306692+00:00",
   "source": "strategy_official_api",
   "sourceUrls": {
     "bitcoinKpis": "https://api.strategy.com/btc/bitcoinKpis",
@@ -20,24 +20,24 @@
   },
   "btcReserve": {
     "btcHoldings": 855000.0,
-    "btcPriceUsd": 49206.0,
-    "btcReserveUsdM": 42071.0,
+    "btcPriceUsd": 49783.0,
+    "btcReserveUsdM": 42565.0,
     "previousBtcReserveUsdM": 42242.0,
     "satsPerShare": 178016.3926,
-    "timestamp": "2026-12-27T05:35:00",
-    "msTimestamp": 1798349736987
+    "timestamp": "2026-12-27T13:04:00",
+    "msTimestamp": 1798376649011
   },
   "mnav": {
-    "value": 1.0203,
+    "value": 1.0084,
     "previousValue": 0.9682,
-    "change": 0.052,
+    "change": 0.0402,
     "band": "low_premium",
     "riskFlag": "normal",
-    "equityPremium": 0.7061
+    "equityPremium": 0.6979
   },
   "dataHealth": {
     "isStale": false,
     "mstrTimestampUtc": "2026-12-24T18:00:00",
-    "btcTimestamp": "2026-12-27T05:35:00"
+    "btcTimestamp": "2026-12-27T13:04:00"
   }
 }
