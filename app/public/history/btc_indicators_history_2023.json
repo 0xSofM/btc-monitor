@@ -10,7 +10,7 @@
     "reserveRisk": 0.0004240354,
     "lthMvrv": 0.8245,
     "lthSopr": 0.5990831445,
-    "lthSoprMa3": 0.5541332299000002,
+    "lthSoprMa3": 0.5541332299000001,
     "mvrvZscore": -0.2235,
     "nupl": -0.1892,
     "sthSopr": 0.9914952187,
@@ -136,7 +136,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1456,
+    "reserveRiskPrimaryLagDays": -1457,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -310,7 +310,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1455,
+    "reserveRiskPrimaryLagDays": -1456,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -484,7 +484,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1454,
+    "reserveRiskPrimaryLagDays": -1455,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -532,7 +532,7 @@
     "reserveRisk": 0.0004295177,
     "lthMvrv": 0.8364,
     "lthSopr": 0.5556606699,
-    "lthSoprMa3": 0.6123788513000001,
+    "lthSoprMa3": 0.6123788513,
     "mvrvZscore": -0.205,
     "nupl": -0.1714,
     "sthSopr": 0.9910492342,
@@ -658,7 +658,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1453,
+    "reserveRiskPrimaryLagDays": -1454,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -832,7 +832,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1452,
+    "reserveRiskPrimaryLagDays": -1453,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1006,7 +1006,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1451,
+    "reserveRiskPrimaryLagDays": -1452,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1054,7 +1054,7 @@
     "reserveRisk": 0.0004315956,
     "lthMvrv": 0.8422,
     "lthSopr": 0.610196435,
-    "lthSoprMa3": 0.6593298912000002,
+    "lthSoprMa3": 0.6593298912000001,
     "mvrvZscore": -0.1923,
     "nupl": -0.1638,
     "sthSopr": 0.9941242446,
@@ -1180,7 +1180,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1450,
+    "reserveRiskPrimaryLagDays": -1451,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1354,7 +1354,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1449,
+    "reserveRiskPrimaryLagDays": -1450,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1528,7 +1528,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1448,
+    "reserveRiskPrimaryLagDays": -1449,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1702,7 +1702,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1447,
+    "reserveRiskPrimaryLagDays": -1448,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -1750,7 +1750,7 @@
     "reserveRisk": 0.0004470008,
     "lthMvrv": 0.8735,
     "lthSopr": 0.4533957869,
-    "lthSoprMa3": 0.5118492490666667,
+    "lthSoprMa3": 0.5118492490666668,
     "mvrvZscore": -0.1321,
     "nupl": -0.0968,
     "sthSopr": 1.0007684013,
@@ -1876,7 +1876,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1446,
+    "reserveRiskPrimaryLagDays": -1447,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2050,7 +2050,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1445,
+    "reserveRiskPrimaryLagDays": -1446,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2098,7 +2098,7 @@
     "reserveRisk": 0.0005054364,
     "lthMvrv": 0.9882,
     "lthSopr": 0.5481964853,
-    "lthSoprMa3": 0.5505207884666669,
+    "lthSoprMa3": 0.5505207884666667,
     "mvrvZscore": 0.0094,
     "nupl": 0.0115,
     "sthSopr": 1.0314980334,
@@ -2224,7 +2224,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1444,
+    "reserveRiskPrimaryLagDays": -1445,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2272,7 +2272,7 @@
     "reserveRisk": 0.0005325366,
     "lthMvrv": 1.0451,
     "lthSopr": 0.5563898091,
-    "lthSoprMa3": 0.5848521292000002,
+    "lthSoprMa3": 0.5848521292000001,
     "mvrvZscore": 0.089,
     "nupl": 0.0591,
     "sthSopr": 1.0165102244,
@@ -2398,7 +2398,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1443,
+    "reserveRiskPrimaryLagDays": -1444,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2572,7 +2572,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1442,
+    "reserveRiskPrimaryLagDays": -1443,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2746,7 +2746,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1441,
+    "reserveRiskPrimaryLagDays": -1442,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2794,7 +2794,7 @@
     "reserveRisk": 0.0005395922,
     "lthMvrv": 1.0573,
     "lthSopr": 0.5762801888,
-    "lthSoprMa3": 0.6819612786000002,
+    "lthSoprMa3": 0.6819612786000001,
     "mvrvZscore": 0.0994,
     "nupl": 0.0662,
     "sthSopr": 1.0819638432,
@@ -2879,7 +2879,7 @@
         "deep": 0.0011001000000000001
       },
       "sthSopr": {
-        "trigger": 0.9902050802635359,
+        "trigger": 0.9902341857546212,
         "deep": 0.9822691658659757
       },
       "sthMvrv": {
@@ -2920,7 +2920,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1440,
+    "reserveRiskPrimaryLagDays": -1441,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -2968,7 +2968,7 @@
     "reserveRisk": 0.0005270141,
     "lthMvrv": 1.0367,
     "lthSopr": 0.6279152,
-    "lthSoprMa3": 0.7035458793333335,
+    "lthSoprMa3": 0.7035458793333333,
     "mvrvZscore": 0.0666,
     "nupl": 0.0456,
     "sthSopr": 1.0520233253,
@@ -3053,7 +3053,7 @@
         "deep": 0.001074
       },
       "sthSopr": {
-        "trigger": 0.9902347016910859,
+        "trigger": 0.9902424862706984,
         "deep": 0.9823784644861605
       },
       "sthMvrv": {
@@ -3094,7 +3094,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1439,
+    "reserveRiskPrimaryLagDays": -1440,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -3142,7 +3142,7 @@
     "reserveRisk": 0.0005335637,
     "lthMvrv": 1.0503,
     "lthSopr": 0.5266810004,
-    "lthSoprMa3": 0.5769587964000001,
+    "lthSoprMa3": 0.5769587964,
     "mvrvZscore": 0.0924,
     "nupl": 0.0637,
     "sthSopr": 1.0539807736,
@@ -3227,7 +3227,7 @@
         "deep": 0.001074
       },
       "sthSopr": {
-        "trigger": 0.9902424862706984,
+        "trigger": 0.9902643779201973,
         "deep": 0.9824661457433396
       },
       "sthMvrv": {
@@ -3268,7 +3268,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1438,
+    "reserveRiskPrimaryLagDays": -1439,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -3316,7 +3316,7 @@
     "reserveRisk": 0.0005718623,
     "lthMvrv": 1.1269,
     "lthSopr": 0.5628264752,
-    "lthSoprMa3": 0.5724742252000001,
+    "lthSoprMa3": 0.5724742252,
     "mvrvZscore": 0.203,
     "nupl": 0.1293,
     "sthSopr": 1.0354475502,
@@ -3401,7 +3401,7 @@
         "deep": 0.0010739
       },
       "sthSopr": {
-        "trigger": 0.9902643779201973,
+        "trigger": 0.9902750216995911,
         "deep": 0.9824661457433396
       },
       "sthMvrv": {
@@ -3442,7 +3442,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1437,
+    "reserveRiskPrimaryLagDays": -1438,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -3490,7 +3490,7 @@
     "reserveRisk": 0.0005832249,
     "lthMvrv": 1.1354,
     "lthSopr": 0.5805303337,
-    "lthSoprMa3": 0.5566792697666668,
+    "lthSoprMa3": 0.5566792697666667,
     "mvrvZscore": 0.2044,
     "nupl": 0.1325,
     "sthSopr": 1.0184969845,
@@ -3575,7 +3575,7 @@
         "deep": 0.0010728
       },
       "sthSopr": {
-        "trigger": 0.9902750216995911,
+        "trigger": 0.9902777788508009,
         "deep": 0.982515598501823
       },
       "sthMvrv": {
@@ -3616,7 +3616,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1436,
+    "reserveRiskPrimaryLagDays": -1437,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -3664,7 +3664,7 @@
     "reserveRisk": 0.0005704066,
     "lthMvrv": 1.1313,
     "lthSopr": 0.7917158348,
-    "lthSoprMa3": 0.6450242145666668,
+    "lthSoprMa3": 0.6450242145666666,
     "mvrvZscore": 0.2059,
     "nupl": 0.1296,
     "sthSopr": 1.0721271621,
@@ -3749,7 +3749,7 @@
         "deep": 0.0010708
       },
       "sthSopr": {
-        "trigger": 0.9902777788508009,
+        "trigger": 0.9902840704441895,
         "deep": 0.982588906991811
       },
       "sthMvrv": {
@@ -3790,7 +3790,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1435,
+    "reserveRiskPrimaryLagDays": -1436,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -3838,7 +3838,7 @@
     "reserveRisk": 0.0005791671,
     "lthMvrv": 1.1441,
     "lthSopr": 0.6140697571,
-    "lthSoprMa3": 0.6621053085333335,
+    "lthSoprMa3": 0.6621053085333334,
     "mvrvZscore": 0.2019,
     "nupl": 0.1371,
     "sthSopr": 1.0587311991,
@@ -3923,7 +3923,7 @@
         "deep": 0.0010688000000000002
       },
       "sthSopr": {
-        "trigger": 0.9902840704441895,
+        "trigger": 0.990297617090101,
         "deep": 0.982601012945155
       },
       "sthMvrv": {
@@ -3964,7 +3964,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1434,
+    "reserveRiskPrimaryLagDays": -1435,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4012,7 +4012,7 @@
     "reserveRisk": 0.0005757017,
     "lthMvrv": 1.1358,
     "lthSopr": 0.7285698069,
-    "lthSoprMa3": 0.7114517996000002,
+    "lthSoprMa3": 0.7114517995999999,
     "mvrvZscore": 0.198,
     "nupl": 0.1259,
     "sthSopr": 1.048612424,
@@ -4097,7 +4097,7 @@
         "deep": 0.001067
       },
       "sthSopr": {
-        "trigger": 0.990297617090101,
+        "trigger": 0.9903031333758296,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -4138,7 +4138,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1433,
+    "reserveRiskPrimaryLagDays": -1434,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4271,7 +4271,7 @@
         "deep": 0.0010668000000000001
       },
       "sthSopr": {
-        "trigger": 0.9903031333758296,
+        "trigger": 0.9903842065101154,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -4312,7 +4312,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1432,
+    "reserveRiskPrimaryLagDays": -1433,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4445,7 +4445,7 @@
         "deep": 0.0010648
       },
       "sthSopr": {
-        "trigger": 0.9903842065101154,
+        "trigger": 0.9903983122563196,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -4486,7 +4486,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1431,
+    "reserveRiskPrimaryLagDays": -1432,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4619,7 +4619,7 @@
         "deep": 0.0010628999999999999
       },
       "sthSopr": {
-        "trigger": 0.9903983122563196,
+        "trigger": 0.9904735732793212,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -4660,7 +4660,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1430,
+    "reserveRiskPrimaryLagDays": -1431,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4708,7 +4708,7 @@
     "reserveRisk": 0.0005792798,
     "lthMvrv": 1.1517,
     "lthSopr": 0.8326566994,
-    "lthSoprMa3": 0.7339943096666669,
+    "lthSoprMa3": 0.7339943096666667,
     "mvrvZscore": 0.2268,
     "nupl": 0.1413,
     "sthSopr": 1.0325862805,
@@ -4793,7 +4793,7 @@
         "deep": 0.001062
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -4834,7 +4834,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1429,
+    "reserveRiskPrimaryLagDays": -1430,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -4882,7 +4882,7 @@
     "reserveRisk": 0.0005977553,
     "lthMvrv": 1.1913,
     "lthSopr": 0.7594008324,
-    "lthSoprMa3": 0.7427503795666669,
+    "lthSoprMa3": 0.7427503795666667,
     "mvrvZscore": 0.2803,
     "nupl": 0.167,
     "sthSopr": 1.0386718348,
@@ -4967,7 +4967,7 @@
         "deep": 0.0010617
       },
       "sthSopr": {
-        "trigger": 0.9904822100148769,
+        "trigger": 0.9905939846254803,
         "deep": 0.982697236080192
       },
       "sthMvrv": {
@@ -5008,7 +5008,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1428,
+    "reserveRiskPrimaryLagDays": -1429,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -5141,7 +5141,7 @@
         "deep": 0.0010589
       },
       "sthSopr": {
-        "trigger": 0.9905939846254803,
+        "trigger": 0.9906143199828795,
         "deep": 0.9827866980031955
       },
       "sthMvrv": {
@@ -5182,7 +5182,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1427,
+    "reserveRiskPrimaryLagDays": -1428,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -5315,7 +5315,7 @@
         "deep": 0.0010577
       },
       "sthSopr": {
-        "trigger": 0.9906143199828795,
+        "trigger": 0.9906296963310053,
         "deep": 0.9828061334358184
       },
       "sthMvrv": {
@@ -5356,7 +5356,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1426,
+    "reserveRiskPrimaryLagDays": -1427,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -5404,7 +5404,7 @@
     "reserveRisk": 0.0005961805,
     "lthMvrv": 1.1893,
     "lthSopr": 0.6865008963,
-    "lthSoprMa3": 0.7292176950000001,
+    "lthSoprMa3": 0.729217695,
     "mvrvZscore": 0.2747,
     "nupl": 0.1652,
     "sthSopr": 1.0653884321,
@@ -5489,7 +5489,7 @@
         "deep": 0.0010549
       },
       "sthSopr": {
-        "trigger": 0.9906296963310053,
+        "trigger": 0.9907447682557174,
         "deep": 0.9828298056314136
       },
       "sthMvrv": {
@@ -5530,7 +5530,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1425,
+    "reserveRiskPrimaryLagDays": -1426,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -5663,7 +5663,7 @@
         "deep": 0.0010539
       },
       "sthSopr": {
-        "trigger": 0.9907447682557174,
+        "trigger": 0.9907856869237726,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -5704,7 +5704,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1424,
+    "reserveRiskPrimaryLagDays": -1425,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -5752,7 +5752,7 @@
     "reserveRisk": 0.0005880506,
     "lthMvrv": 1.1752,
     "lthSopr": 0.7412950235,
-    "lthSoprMa3": 0.6959167706666668,
+    "lthSoprMa3": 0.6959167706666666,
     "mvrvZscore": 0.2541,
     "nupl": 0.154,
     "sthSopr": 1.0611358517,
@@ -5837,7 +5837,7 @@
         "deep": 0.001053
       },
       "sthSopr": {
-        "trigger": 0.9908363187365288,
+        "trigger": 0.9908387528820723,
         "deep": 0.982861366223042
       },
       "sthMvrv": {
@@ -5878,7 +5878,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1423,
+    "reserveRiskPrimaryLagDays": -1424,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6052,7 +6052,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1422,
+    "reserveRiskPrimaryLagDays": -1423,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6100,7 +6100,7 @@
     "reserveRisk": 0.0005764172,
     "lthMvrv": 1.1533,
     "lthSopr": 0.7287885265,
-    "lthSoprMa3": 0.7553243167666669,
+    "lthSoprMa3": 0.7553243167666667,
     "mvrvZscore": 0.2192,
     "nupl": 0.1357,
     "sthSopr": 1.0308045983,
@@ -6226,7 +6226,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1421,
+    "reserveRiskPrimaryLagDays": -1422,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6274,7 +6274,7 @@
     "reserveRisk": 0.0005734783,
     "lthMvrv": 1.1484,
     "lthSopr": 0.8566566248,
-    "lthSoprMa3": 0.7937781838666669,
+    "lthSoprMa3": 0.7937781838666668,
     "mvrvZscore": 0.2041,
     "nupl": 0.1287,
     "sthSopr": 1.0272121279,
@@ -6400,7 +6400,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1420,
+    "reserveRiskPrimaryLagDays": -1421,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6574,7 +6574,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1419,
+    "reserveRiskPrimaryLagDays": -1420,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6622,7 +6622,7 @@
     "reserveRisk": 0.0005749363,
     "lthMvrv": 1.1512,
     "lthSopr": 0.9474631213,
-    "lthSoprMa3": 0.8204664148666669,
+    "lthSoprMa3": 0.8204664148666668,
     "mvrvZscore": 0.2173,
     "nupl": 0.1358,
     "sthSopr": 1.0161634629,
@@ -6748,7 +6748,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1418,
+    "reserveRiskPrimaryLagDays": -1419,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -6796,7 +6796,7 @@
     "reserveRisk": 0.0005457129,
     "lthMvrv": 1.0931,
     "lthSopr": 0.7651809332,
-    "lthSoprMa3": 0.7899745176666668,
+    "lthSoprMa3": 0.7899745176666667,
     "mvrvZscore": 0.1388,
     "nupl": 0.0898,
     "sthSopr": 1.0388443001,
@@ -6922,7 +6922,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1417,
+    "reserveRiskPrimaryLagDays": -1418,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7096,7 +7096,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1416,
+    "reserveRiskPrimaryLagDays": -1417,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7270,7 +7270,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1415,
+    "reserveRiskPrimaryLagDays": -1416,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7444,7 +7444,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1414,
+    "reserveRiskPrimaryLagDays": -1415,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7492,7 +7492,7 @@
     "reserveRisk": 0.000540401,
     "lthMvrv": 1.0874,
     "lthSopr": 0.7383819871,
-    "lthSoprMa3": 0.7149147965333335,
+    "lthSoprMa3": 0.7149147965333333,
     "mvrvZscore": 0.1382,
     "nupl": 0.0894,
     "sthSopr": 1.0009775087,
@@ -7618,7 +7618,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1413,
+    "reserveRiskPrimaryLagDays": -1414,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7792,7 +7792,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1412,
+    "reserveRiskPrimaryLagDays": -1413,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -7966,7 +7966,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1411,
+    "reserveRiskPrimaryLagDays": -1412,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -8140,7 +8140,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1410,
+    "reserveRiskPrimaryLagDays": -1411,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -8188,7 +8188,7 @@
     "reserveRisk": 0.0006132468,
     "lthMvrv": 1.2411,
     "lthSopr": 0.7315383576,
-    "lthSoprMa3": 0.7507328698000002,
+    "lthSoprMa3": 0.7507328698000001,
     "mvrvZscore": 0.3338,
     "nupl": 0.1923,
     "sthSopr": 1.056862887,
@@ -8314,7 +8314,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1409,
+    "reserveRiskPrimaryLagDays": -1410,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -8362,7 +8362,7 @@
     "reserveRisk": 0.0006130708,
     "lthMvrv": 1.2385,
     "lthSopr": 0.7319761621,
-    "lthSoprMa3": 0.765929881366667,
+    "lthSoprMa3": 0.7659298813666667,
     "mvrvZscore": 0.3357,
     "nupl": 0.1935,
     "sthSopr": 1.0189116781,
@@ -8488,7 +8488,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1408,
+    "reserveRiskPrimaryLagDays": -1409,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -8662,7 +8662,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1407,
+    "reserveRiskPrimaryLagDays": -1408,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -8836,7 +8836,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1406,
+    "reserveRiskPrimaryLagDays": -1407,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9010,7 +9010,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1405,
+    "reserveRiskPrimaryLagDays": -1406,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9058,7 +9058,7 @@
     "reserveRisk": 0.0005977281,
     "lthMvrv": 1.2134,
     "lthSopr": 0.684078132,
-    "lthSoprMa3": 0.7643240855333335,
+    "lthSoprMa3": 0.7643240855333334,
     "mvrvZscore": 0.3019,
     "nupl": 0.1785,
     "sthSopr": 1.0488454354,
@@ -9184,7 +9184,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1404,
+    "reserveRiskPrimaryLagDays": -1405,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9358,7 +9358,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1403,
+    "reserveRiskPrimaryLagDays": -1404,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9532,7 +9532,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1402,
+    "reserveRiskPrimaryLagDays": -1403,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9706,7 +9706,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1401,
+    "reserveRiskPrimaryLagDays": -1402,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -9754,7 +9754,7 @@
     "reserveRisk": 0.0005805058,
     "lthMvrv": 1.1829,
     "lthSopr": 0.8633277431,
-    "lthSoprMa3": 0.7518815455333335,
+    "lthSoprMa3": 0.7518815455333333,
     "mvrvZscore": 0.2583,
     "nupl": 0.1568,
     "sthSopr": 1.0058425512,
@@ -9880,7 +9880,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1400,
+    "reserveRiskPrimaryLagDays": -1401,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10054,7 +10054,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1399,
+    "reserveRiskPrimaryLagDays": -1400,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10102,7 +10102,7 @@
     "reserveRisk": 0.0005742923,
     "lthMvrv": 1.1687,
     "lthSopr": 0.6170037981,
-    "lthSoprMa3": 0.8022700128333335,
+    "lthSoprMa3": 0.8022700128333334,
     "mvrvZscore": 0.2317,
     "nupl": 0.1421,
     "sthSopr": 1.0130329712,
@@ -10195,7 +10195,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.7896821863419129,
+        "trigger": 0.7896821863419128,
         "deep": 0.6388877138489762
       },
       "mvrvZscoreCore": {
@@ -10228,7 +10228,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1398,
+    "reserveRiskPrimaryLagDays": -1399,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10402,7 +10402,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1397,
+    "reserveRiskPrimaryLagDays": -1398,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10576,7 +10576,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1396,
+    "reserveRiskPrimaryLagDays": -1397,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10624,7 +10624,7 @@
     "reserveRisk": 0.0005515801,
     "lthMvrv": 1.1284,
     "lthSopr": 0.9427764941,
-    "lthSoprMa3": 0.7833958135666669,
+    "lthSoprMa3": 0.7833958135666667,
     "mvrvZscore": 0.1767,
     "nupl": 0.1133,
     "sthSopr": 1.0076369027,
@@ -10750,7 +10750,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1395,
+    "reserveRiskPrimaryLagDays": -1396,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10924,7 +10924,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1394,
+    "reserveRiskPrimaryLagDays": -1395,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -10972,7 +10972,7 @@
     "reserveRisk": 0.0005537169,
     "lthMvrv": 1.1351,
     "lthSopr": 0.6298219251,
-    "lthSoprMa3": 0.9020276231000003,
+    "lthSoprMa3": 0.9020276231000001,
     "mvrvZscore": 0.1825,
     "nupl": 0.1165,
     "sthSopr": 1.0031412316,
@@ -11098,7 +11098,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1393,
+    "reserveRiskPrimaryLagDays": -1394,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -11146,7 +11146,7 @@
     "reserveRisk": 0.0005535651,
     "lthMvrv": 1.1355,
     "lthSopr": 0.795998056,
-    "lthSoprMa3": 0.8531014770666668,
+    "lthSoprMa3": 0.8531014770666667,
     "mvrvZscore": 0.1825,
     "nupl": 0.116,
     "sthSopr": 0.9936482369,
@@ -11272,7 +11272,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1392,
+    "reserveRiskPrimaryLagDays": -1393,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -11320,7 +11320,7 @@
     "reserveRisk": 0.00054493,
     "lthMvrv": 1.1241,
     "lthSopr": 0.5221819211,
-    "lthSoprMa3": 0.6493339674000002,
+    "lthSoprMa3": 0.6493339674,
     "mvrvZscore": 0.1704,
     "nupl": 0.1105,
     "sthSopr": 0.9979630291,
@@ -11414,7 +11414,7 @@
       },
       "lthSopr": {
         "trigger": 0.7934374267793743,
-        "deep": 0.6448504469389558
+        "deep": 0.6448504469389555
       },
       "mvrvZscoreCore": {
         "trigger": 0.0,
@@ -11446,7 +11446,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1391,
+    "reserveRiskPrimaryLagDays": -1392,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -11620,7 +11620,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1390,
+    "reserveRiskPrimaryLagDays": -1391,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -11668,7 +11668,7 @@
     "reserveRisk": 0.0005011178,
     "lthMvrv": 1.0348,
     "lthSopr": 0.8044303087,
-    "lthSoprMa3": 0.7323740135333335,
+    "lthSoprMa3": 0.7323740135333333,
     "mvrvZscore": 0.0434,
     "nupl": 0.0308,
     "sthSopr": 0.9995164325,
@@ -11794,7 +11794,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1389,
+    "reserveRiskPrimaryLagDays": -1390,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -11842,7 +11842,7 @@
     "reserveRisk": 0.000494918,
     "lthMvrv": 1.0224,
     "lthSopr": 0.8439806289,
-    "lthSoprMa3": 0.8396402494666669,
+    "lthSoprMa3": 0.8396402494666667,
     "mvrvZscore": 0.105,
     "nupl": 0.0193,
     "sthSopr": 0.9922004728,
@@ -11968,7 +11968,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1388,
+    "reserveRiskPrimaryLagDays": -1389,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12016,7 +12016,7 @@
     "reserveRisk": 0.0004997632,
     "lthMvrv": 1.041262,
     "lthSopr": 0.7918951853368762,
-    "lthSoprMa3": 0.8134353743122923,
+    "lthSoprMa3": 0.8134353743122921,
     "mvrvZscore": 0.1666,
     "nupl": 0.0301,
     "sthSopr": 0.982796047431629,
@@ -12110,7 +12110,7 @@
       },
       "lthSopr": {
         "trigger": 0.7961292169246699,
-        "deep": 0.6492426258201173
+        "deep": 0.6492426258201172
       },
       "mvrvZscoreCore": {
         "trigger": 0.0,
@@ -12142,7 +12142,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1387,
+    "reserveRiskPrimaryLagDays": -1388,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12190,7 +12190,7 @@
     "reserveRisk": 0.0005291187,
     "lthMvrv": 1.111763,
     "lthSopr": 0.7863471809197666,
-    "lthSoprMa3": 0.8074076650522145,
+    "lthSoprMa3": 0.8074076650522143,
     "mvrvZscore": 0.2282,
     "nupl": 0.0984,
     "sthSopr": 0.9911647237158145,
@@ -12316,7 +12316,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1386,
+    "reserveRiskPrimaryLagDays": -1387,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12490,7 +12490,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1385,
+    "reserveRiskPrimaryLagDays": -1386,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12538,7 +12538,7 @@
     "reserveRisk": 0.0006038946,
     "lthMvrv": 1.255996,
     "lthSopr": 0.8345078775791963,
-    "lthSoprMa3": 0.8112539681012532,
+    "lthSoprMa3": 0.8112539681012528,
     "mvrvZscore": 0.3514,
     "nupl": 0.1972,
     "sthSopr": 1.0349341559289535,
@@ -12664,7 +12664,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1384,
+    "reserveRiskPrimaryLagDays": -1385,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12712,7 +12712,7 @@
     "reserveRisk": 0.000598519,
     "lthMvrv": 1.241182,
     "lthSopr": 0.8500414303817968,
-    "lthSoprMa3": 0.8324853845885966,
+    "lthSoprMa3": 0.8324853845885963,
     "mvrvZscore": 0.4129,
     "nupl": 0.1833,
     "sthSopr": 1.0324522279644768,
@@ -12805,7 +12805,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8020632976760438,
+        "trigger": 0.8020632976760437,
         "deep": 0.651478196165921
       },
       "mvrvZscoreCore": {
@@ -12838,7 +12838,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1383,
+    "reserveRiskPrimaryLagDays": -1384,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -12886,7 +12886,7 @@
     "reserveRisk": 0.000612446,
     "lthMvrv": 1.273223,
     "lthSopr": 0.8717511265840722,
-    "lthSoprMa3": 0.8521001448483553,
+    "lthSoprMa3": 0.8521001448483552,
     "mvrvZscore": 0.4745,
     "nupl": 0.2074,
     "sthSopr": 1.0256936139822384,
@@ -13012,7 +13012,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1382,
+    "reserveRiskPrimaryLagDays": -1383,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13060,7 +13060,7 @@
     "reserveRisk": 0.0006771193,
     "lthMvrv": 1.4021,
     "lthSopr": 0.768536519,
-    "lthSoprMa3": 0.8301096919886232,
+    "lthSoprMa3": 0.830109691988623,
     "mvrvZscore": 0.536,
     "nupl": 0.275,
     "sthSopr": 1.050597885,
@@ -13186,7 +13186,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1381,
+    "reserveRiskPrimaryLagDays": -1382,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13234,7 +13234,7 @@
     "reserveRisk": 0.0006616793,
     "lthMvrv": 1.3715,
     "lthSopr": 1.1062127699,
-    "lthSoprMa3": 0.9155001384946909,
+    "lthSoprMa3": 0.9155001384946907,
     "mvrvZscore": 0.5028,
     "nupl": 0.2612,
     "sthSopr": 1.0220070553,
@@ -13360,7 +13360,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1380,
+    "reserveRiskPrimaryLagDays": -1381,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13408,7 +13408,7 @@
     "reserveRisk": 0.0006879166,
     "lthMvrv": 1.4331,
     "lthSopr": 0.9637773588,
-    "lthSoprMa3": 0.9461755492333336,
+    "lthSoprMa3": 0.9461755492333334,
     "mvrvZscore": 0.5864,
     "nupl": 0.2883,
     "sthSopr": 1.0322346924,
@@ -13534,7 +13534,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1379,
+    "reserveRiskPrimaryLagDays": -1380,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13582,7 +13582,7 @@
     "reserveRisk": 0.0006836737,
     "lthMvrv": 1.4242,
     "lthSopr": 0.9421836338,
-    "lthSoprMa3": 1.0040579208333336,
+    "lthSoprMa3": 1.0040579208333333,
     "mvrvZscore": 0.5604,
     "nupl": 0.2814,
     "sthSopr": 1.0495929607,
@@ -13708,7 +13708,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1378,
+    "reserveRiskPrimaryLagDays": -1379,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13882,7 +13882,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1377,
+    "reserveRiskPrimaryLagDays": -1378,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -13930,7 +13930,7 @@
     "reserveRisk": 0.0006649,
     "lthMvrv": 1.387,
     "lthSopr": 1.0071293744,
-    "lthSoprMa3": 1.023820585166667,
+    "lthSoprMa3": 1.0238205851666669,
     "mvrvZscore": 0.5236,
     "nupl": 0.27,
     "sthSopr": 1.0554915032,
@@ -14056,7 +14056,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1376,
+    "reserveRiskPrimaryLagDays": -1377,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14230,7 +14230,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1375,
+    "reserveRiskPrimaryLagDays": -1376,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14371,7 +14371,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.807238722144706,
+        "trigger": 0.8072387221447059,
         "deep": 0.6582684865945116
       },
       "mvrvZscoreCore": {
@@ -14404,7 +14404,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1374,
+    "reserveRiskPrimaryLagDays": -1375,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14452,7 +14452,7 @@
     "reserveRisk": 0.0006695939,
     "lthMvrv": 1.4005,
     "lthSopr": 1.0461807202,
-    "lthSoprMa3": 1.1030555880000004,
+    "lthSoprMa3": 1.1030555880000001,
     "mvrvZscore": 0.5213,
     "nupl": 0.273,
     "sthSopr": 1.0254078928,
@@ -14545,7 +14545,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8080385231536744,
+        "trigger": 0.8080385231536743,
         "deep": 0.6583535338789147
       },
       "mvrvZscoreCore": {
@@ -14578,7 +14578,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1373,
+    "reserveRiskPrimaryLagDays": -1374,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14626,7 +14626,7 @@
     "reserveRisk": 0.0006774916,
     "lthMvrv": 1.428355,
     "lthSopr": 1.016600428963593,
-    "lthSoprMa3": 1.055543586321198,
+    "lthSoprMa3": 1.0555435863211977,
     "mvrvZscore": 0.5131,
     "nupl": 0.2863,
     "sthSopr": 1.0177501391738106,
@@ -14752,7 +14752,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1372,
+    "reserveRiskPrimaryLagDays": -1373,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14800,7 +14800,7 @@
     "reserveRisk": 0.0006605355,
     "lthMvrv": 1.387,
     "lthSopr": 0.9067151177,
-    "lthSoprMa3": 0.9898320889545312,
+    "lthSoprMa3": 0.9898320889545311,
     "mvrvZscore": 0.5049,
     "nupl": 0.263,
     "sthSopr": 1.1200728042,
@@ -14894,7 +14894,7 @@
       },
       "lthSopr": {
         "trigger": 0.8100470959986187,
-        "deep": 0.6592347033784726
+        "deep": 0.6592347033784725
       },
       "mvrvZscoreCore": {
         "trigger": 0.0,
@@ -14926,7 +14926,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1371,
+    "reserveRiskPrimaryLagDays": -1372,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -14974,7 +14974,7 @@
     "reserveRisk": 0.0006615482,
     "lthMvrv": 1.3885,
     "lthSopr": 1.0712839943,
-    "lthSoprMa3": 0.9981998469878647,
+    "lthSoprMa3": 0.9981998469878643,
     "mvrvZscore": 0.5135,
     "nupl": 0.2664,
     "sthSopr": 1.0326429738,
@@ -15067,7 +15067,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.811023633771686,
+        "trigger": 0.8110236337716857,
         "deep": 0.6607676382953375
       },
       "mvrvZscoreCore": {
@@ -15100,7 +15100,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1370,
+    "reserveRiskPrimaryLagDays": -1371,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -15148,7 +15148,7 @@
     "reserveRisk": 0.0006903207,
     "lthMvrv": 1.445,
     "lthSopr": 0.8713742524,
-    "lthSoprMa3": 0.9497911214666669,
+    "lthSoprMa3": 0.9497911214666668,
     "mvrvZscore": 0.5903,
     "nupl": 0.2942,
     "sthSopr": 1.0250016112,
@@ -15274,7 +15274,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1369,
+    "reserveRiskPrimaryLagDays": -1370,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -15322,7 +15322,7 @@
     "reserveRisk": 0.0006814895,
     "lthMvrv": 1.4718,
     "lthSopr": 0.4528468501,
-    "lthSoprMa3": 0.7985016989333334,
+    "lthSoprMa3": 0.7985016989333333,
     "mvrvZscore": 0.586,
     "nupl": 0.2968,
     "sthSopr": 1.0301752206,
@@ -15416,7 +15416,7 @@
       },
       "lthSopr": {
         "trigger": 0.8121187402546755,
-        "deep": 0.6620890453829642
+        "deep": 0.6620890453829641
       },
       "mvrvZscoreCore": {
         "trigger": 0.0,
@@ -15448,7 +15448,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1368,
+    "reserveRiskPrimaryLagDays": -1369,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -15496,7 +15496,7 @@
     "reserveRisk": 0.000691266,
     "lthMvrv": 1.4938,
     "lthSopr": 1.2360143187,
-    "lthSoprMa3": 0.8534118070666669,
+    "lthSoprMa3": 0.8534118070666666,
     "mvrvZscore": 0.6192,
     "nupl": 0.307,
     "sthSopr": 1.0546449341,
@@ -15622,7 +15622,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1367,
+    "reserveRiskPrimaryLagDays": -1368,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -15670,7 +15670,7 @@
     "reserveRisk": 0.0006909754,
     "lthMvrv": 1.494,
     "lthSopr": 1.1928459345,
-    "lthSoprMa3": 0.9605690344333335,
+    "lthSoprMa3": 0.9605690344333334,
     "mvrvZscore": 0.6172,
     "nupl": 0.3063,
     "sthSopr": 1.0418364465,
@@ -15796,7 +15796,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1366,
+    "reserveRiskPrimaryLagDays": -1367,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -15844,7 +15844,7 @@
     "reserveRisk": 0.000679502,
     "lthMvrv": 1.4699,
     "lthSopr": 1.1686393251,
-    "lthSoprMa3": 1.1991665261000002,
+    "lthSoprMa3": 1.1991665261,
     "mvrvZscore": 0.5935,
     "nupl": 0.2992,
     "sthSopr": 1.0252031697,
@@ -15970,7 +15970,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1365,
+    "reserveRiskPrimaryLagDays": -1366,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16144,7 +16144,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1364,
+    "reserveRiskPrimaryLagDays": -1365,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16192,7 +16192,7 @@
     "reserveRisk": 0.0006828938,
     "lthMvrv": 1.482,
     "lthSopr": 0.8488142766,
-    "lthSoprMa3": 1.1004311312000001,
+    "lthSoprMa3": 1.1004311312,
     "mvrvZscore": 0.5892,
     "nupl": 0.2991,
     "sthSopr": 1.041991451,
@@ -16285,7 +16285,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8133424124306894,
+        "trigger": 0.8133424124306892,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -16318,7 +16318,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1363,
+    "reserveRiskPrimaryLagDays": -1364,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16366,7 +16366,7 @@
     "reserveRisk": 0.000681742,
     "lthMvrv": 1.4811,
     "lthSopr": 0.8785709022,
-    "lthSoprMa3": 1.0037416569000002,
+    "lthSoprMa3": 1.0037416569,
     "mvrvZscore": 0.5847,
     "nupl": 0.2981,
     "sthSopr": 1.0644097072,
@@ -16492,7 +16492,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1362,
+    "reserveRiskPrimaryLagDays": -1363,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16540,7 +16540,7 @@
     "reserveRisk": 0.0006772429,
     "lthMvrv": 1.4726,
     "lthSopr": 0.7573794327,
-    "lthSoprMa3": 0.8282548705000002,
+    "lthSoprMa3": 0.8282548705,
     "mvrvZscore": 0.5801,
     "nupl": 0.2949,
     "sthSopr": 1.0496152596,
@@ -16666,7 +16666,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1361,
+    "reserveRiskPrimaryLagDays": -1362,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16714,7 +16714,7 @@
     "reserveRisk": 0.0006740393,
     "lthMvrv": 1.4687,
     "lthSopr": 0.812177489,
-    "lthSoprMa3": 0.8160426079666668,
+    "lthSoprMa3": 0.8160426079666667,
     "mvrvZscore": 0.5755,
     "nupl": 0.2925,
     "sthSopr": 1.0091483313,
@@ -16840,7 +16840,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1360,
+    "reserveRiskPrimaryLagDays": -1361,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -16981,7 +16981,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8163367894585648,
+        "trigger": 0.8163367894585647,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -17014,7 +17014,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1359,
+    "reserveRiskPrimaryLagDays": -1360,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -17188,7 +17188,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1358,
+    "reserveRiskPrimaryLagDays": -1359,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -17329,7 +17329,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.820076573406667,
+        "trigger": 0.8200765734066668,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -17362,7 +17362,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1357,
+    "reserveRiskPrimaryLagDays": -1358,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -17410,7 +17410,7 @@
     "reserveRisk": 0.0007280706,
     "lthMvrv": 1.5924,
     "lthSopr": 0.9247349311,
-    "lthSoprMa3": 0.9616594935666668,
+    "lthSoprMa3": 0.9616594935666667,
     "mvrvZscore": 0.7342,
     "nupl": 0.344,
     "sthSopr": 1.067076327,
@@ -17536,7 +17536,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1356,
+    "reserveRiskPrimaryLagDays": -1357,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -17584,7 +17584,7 @@
     "reserveRisk": 0.0007212786,
     "lthMvrv": 1.5818,
     "lthSopr": 0.8558161418,
-    "lthSoprMa3": 0.8910208420000002,
+    "lthSoprMa3": 0.8910208420000001,
     "mvrvZscore": 0.7381,
     "nupl": 0.3364,
     "sthSopr": 1.0491444287,
@@ -17710,7 +17710,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1355,
+    "reserveRiskPrimaryLagDays": -1356,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -17884,7 +17884,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1354,
+    "reserveRiskPrimaryLagDays": -1355,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18058,7 +18058,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1353,
+    "reserveRiskPrimaryLagDays": -1354,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18106,7 +18106,7 @@
     "reserveRisk": 0.0007273452,
     "lthMvrv": 1.5992,
     "lthSopr": 1.0128637323,
-    "lthSoprMa3": 1.0821744941333338,
+    "lthSoprMa3": 1.0821744941333333,
     "mvrvZscore": 0.722,
     "nupl": 0.3441,
     "sthSopr": 1.0304244459,
@@ -18232,7 +18232,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1352,
+    "reserveRiskPrimaryLagDays": -1353,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18406,7 +18406,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1351,
+    "reserveRiskPrimaryLagDays": -1352,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18454,7 +18454,7 @@
     "reserveRisk": 0.000706649,
     "lthMvrv": 1.5568,
     "lthSopr": 0.9236897407,
-    "lthSoprMa3": 1.0005261808000003,
+    "lthSoprMa3": 1.0005261807999999,
     "mvrvZscore": 0.6741,
     "nupl": 0.3244,
     "sthSopr": 1.0297517387,
@@ -18580,7 +18580,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1350,
+    "reserveRiskPrimaryLagDays": -1351,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18628,7 +18628,7 @@
     "reserveRisk": 0.0007267192,
     "lthMvrv": 1.6057,
     "lthSopr": 1.2301647138,
-    "lthSoprMa3": 1.0729598413000003,
+    "lthSoprMa3": 1.0729598413,
     "mvrvZscore": 0.6501,
     "nupl": 0.3452,
     "sthSopr": 1.0329601934,
@@ -18754,7 +18754,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1349,
+    "reserveRiskPrimaryLagDays": -1350,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -18928,7 +18928,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1348,
+    "reserveRiskPrimaryLagDays": -1349,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19102,7 +19102,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1347,
+    "reserveRiskPrimaryLagDays": -1348,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19276,7 +19276,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1346,
+    "reserveRiskPrimaryLagDays": -1347,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19450,7 +19450,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1345,
+    "reserveRiskPrimaryLagDays": -1346,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19591,7 +19591,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8279787753300376,
+        "trigger": 0.8279787753300374,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -19624,7 +19624,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1344,
+    "reserveRiskPrimaryLagDays": -1345,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19798,7 +19798,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1343,
+    "reserveRiskPrimaryLagDays": -1344,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -19972,7 +19972,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1342,
+    "reserveRiskPrimaryLagDays": -1343,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20146,7 +20146,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1341,
+    "reserveRiskPrimaryLagDays": -1342,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20320,7 +20320,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1340,
+    "reserveRiskPrimaryLagDays": -1341,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20461,7 +20461,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.8300886457380146,
+        "trigger": 0.8300886457380144,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -20494,7 +20494,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1339,
+    "reserveRiskPrimaryLagDays": -1340,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20668,7 +20668,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1338,
+    "reserveRiskPrimaryLagDays": -1339,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20842,7 +20842,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1337,
+    "reserveRiskPrimaryLagDays": -1338,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -20983,7 +20983,7 @@
         "deep": 0.81322859
       },
       "lthSopr": {
-        "trigger": 0.83237367995137,
+        "trigger": 0.8323736799513698,
         "deep": 0.6644597544300211
       },
       "mvrvZscoreCore": {
@@ -21016,7 +21016,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1336,
+    "reserveRiskPrimaryLagDays": -1337,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -21190,7 +21190,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1335,
+    "reserveRiskPrimaryLagDays": -1336,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -21364,7 +21364,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1334,
+    "reserveRiskPrimaryLagDays": -1335,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -21538,7 +21538,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1333,
+    "reserveRiskPrimaryLagDays": -1334,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -21712,7 +21712,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1332,
+    "reserveRiskPrimaryLagDays": -1333,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -21886,7 +21886,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1331,
+    "reserveRiskPrimaryLagDays": -1332,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22060,7 +22060,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1330,
+    "reserveRiskPrimaryLagDays": -1331,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22234,7 +22234,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1329,
+    "reserveRiskPrimaryLagDays": -1330,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22408,7 +22408,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1328,
+    "reserveRiskPrimaryLagDays": -1329,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22582,7 +22582,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1327,
+    "reserveRiskPrimaryLagDays": -1328,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22756,7 +22756,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1326,
+    "reserveRiskPrimaryLagDays": -1327,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -22930,7 +22930,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1325,
+    "reserveRiskPrimaryLagDays": -1326,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23104,7 +23104,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1324,
+    "reserveRiskPrimaryLagDays": -1325,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23278,7 +23278,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1323,
+    "reserveRiskPrimaryLagDays": -1324,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23452,7 +23452,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1322,
+    "reserveRiskPrimaryLagDays": -1323,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23626,7 +23626,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1321,
+    "reserveRiskPrimaryLagDays": -1322,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23800,7 +23800,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1320,
+    "reserveRiskPrimaryLagDays": -1321,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -23974,7 +23974,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1319,
+    "reserveRiskPrimaryLagDays": -1320,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -24148,7 +24148,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1318,
+    "reserveRiskPrimaryLagDays": -1319,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -24322,7 +24322,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1317,
+    "reserveRiskPrimaryLagDays": -1318,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -24496,7 +24496,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1316,
+    "reserveRiskPrimaryLagDays": -1317,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -24670,7 +24670,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1315,
+    "reserveRiskPrimaryLagDays": -1316,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -24844,7 +24844,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1314,
+    "reserveRiskPrimaryLagDays": -1315,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25018,7 +25018,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1313,
+    "reserveRiskPrimaryLagDays": -1314,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25192,7 +25192,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1312,
+    "reserveRiskPrimaryLagDays": -1313,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25366,7 +25366,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1311,
+    "reserveRiskPrimaryLagDays": -1312,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25540,7 +25540,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1310,
+    "reserveRiskPrimaryLagDays": -1311,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25714,7 +25714,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1309,
+    "reserveRiskPrimaryLagDays": -1310,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -25888,7 +25888,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1308,
+    "reserveRiskPrimaryLagDays": -1309,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26062,7 +26062,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1307,
+    "reserveRiskPrimaryLagDays": -1308,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26236,7 +26236,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1306,
+    "reserveRiskPrimaryLagDays": -1307,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26410,7 +26410,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1305,
+    "reserveRiskPrimaryLagDays": -1306,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26584,7 +26584,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1304,
+    "reserveRiskPrimaryLagDays": -1305,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26758,7 +26758,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1303,
+    "reserveRiskPrimaryLagDays": -1304,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -26932,7 +26932,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1302,
+    "reserveRiskPrimaryLagDays": -1303,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27106,7 +27106,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1301,
+    "reserveRiskPrimaryLagDays": -1302,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27280,7 +27280,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1300,
+    "reserveRiskPrimaryLagDays": -1301,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27454,7 +27454,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1299,
+    "reserveRiskPrimaryLagDays": -1300,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27628,7 +27628,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1298,
+    "reserveRiskPrimaryLagDays": -1299,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27802,7 +27802,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1297,
+    "reserveRiskPrimaryLagDays": -1298,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -27976,7 +27976,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1296,
+    "reserveRiskPrimaryLagDays": -1297,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -28150,7 +28150,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1295,
+    "reserveRiskPrimaryLagDays": -1296,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -28324,7 +28324,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1294,
+    "reserveRiskPrimaryLagDays": -1295,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -28498,7 +28498,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1293,
+    "reserveRiskPrimaryLagDays": -1294,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -28672,7 +28672,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1292,
+    "reserveRiskPrimaryLagDays": -1293,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -28846,7 +28846,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1291,
+    "reserveRiskPrimaryLagDays": -1292,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29020,7 +29020,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1290,
+    "reserveRiskPrimaryLagDays": -1291,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29153,7 +29153,7 @@
         "deep": 0.00068528241
       },
       "sthSopr": {
-        "trigger": 0.9907973343094754,
+        "trigger": 0.9908083477608527,
         "deep": 0.9831096989101631
       },
       "sthMvrv": {
@@ -29194,7 +29194,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1289,
+    "reserveRiskPrimaryLagDays": -1290,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29327,7 +29327,7 @@
         "deep": 0.0006839544100000001
       },
       "sthSopr": {
-        "trigger": 0.9906296963310053,
+        "trigger": 0.9907771076179387,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -29368,7 +29368,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1288,
+    "reserveRiskPrimaryLagDays": -1289,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29501,7 +29501,7 @@
         "deep": 0.00068359571
       },
       "sthSopr": {
-        "trigger": 0.9906143199828795,
+        "trigger": 0.9906296963310053,
         "deep": 0.9829156081857899
       },
       "sthMvrv": {
@@ -29542,7 +29542,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1287,
+    "reserveRiskPrimaryLagDays": -1288,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29675,7 +29675,7 @@
         "deep": 0.00068277862
       },
       "sthSopr": {
-        "trigger": 0.9905939846254803,
+        "trigger": 0.9906143199828795,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -29716,7 +29716,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1286,
+    "reserveRiskPrimaryLagDays": -1287,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -29849,7 +29849,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904822100148769,
+        "trigger": 0.9905939846254803,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -29890,7 +29890,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1285,
+    "reserveRiskPrimaryLagDays": -1286,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30023,7 +30023,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30064,7 +30064,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1284,
+    "reserveRiskPrimaryLagDays": -1285,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30197,7 +30197,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30238,7 +30238,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1283,
+    "reserveRiskPrimaryLagDays": -1284,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30371,7 +30371,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30412,7 +30412,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1282,
+    "reserveRiskPrimaryLagDays": -1283,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30545,7 +30545,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30586,7 +30586,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1281,
+    "reserveRiskPrimaryLagDays": -1282,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30719,7 +30719,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30760,7 +30760,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1280,
+    "reserveRiskPrimaryLagDays": -1281,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -30893,7 +30893,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -30934,7 +30934,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1279,
+    "reserveRiskPrimaryLagDays": -1280,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31067,7 +31067,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31108,7 +31108,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1278,
+    "reserveRiskPrimaryLagDays": -1279,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31241,7 +31241,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31282,7 +31282,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1277,
+    "reserveRiskPrimaryLagDays": -1278,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31415,7 +31415,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31456,7 +31456,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1276,
+    "reserveRiskPrimaryLagDays": -1277,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31589,7 +31589,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31630,7 +31630,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1275,
+    "reserveRiskPrimaryLagDays": -1276,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31763,7 +31763,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31804,7 +31804,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1274,
+    "reserveRiskPrimaryLagDays": -1275,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -31937,7 +31937,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -31978,7 +31978,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1273,
+    "reserveRiskPrimaryLagDays": -1274,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32111,7 +32111,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -32152,7 +32152,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1272,
+    "reserveRiskPrimaryLagDays": -1273,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32285,7 +32285,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -32326,7 +32326,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1271,
+    "reserveRiskPrimaryLagDays": -1272,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32459,7 +32459,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -32500,7 +32500,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1270,
+    "reserveRiskPrimaryLagDays": -1271,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32633,7 +32633,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -32674,7 +32674,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1269,
+    "reserveRiskPrimaryLagDays": -1270,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32807,7 +32807,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -32848,7 +32848,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1268,
+    "reserveRiskPrimaryLagDays": -1269,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -32981,7 +32981,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33022,7 +33022,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1267,
+    "reserveRiskPrimaryLagDays": -1268,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -33155,7 +33155,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33196,7 +33196,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1266,
+    "reserveRiskPrimaryLagDays": -1267,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -33329,7 +33329,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33370,7 +33370,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1265,
+    "reserveRiskPrimaryLagDays": -1266,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -33503,7 +33503,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33544,7 +33544,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1264,
+    "reserveRiskPrimaryLagDays": -1265,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -33677,7 +33677,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33718,7 +33718,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1263,
+    "reserveRiskPrimaryLagDays": -1264,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -33851,7 +33851,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -33892,7 +33892,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1262,
+    "reserveRiskPrimaryLagDays": -1263,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34025,7 +34025,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34066,7 +34066,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1261,
+    "reserveRiskPrimaryLagDays": -1262,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34199,7 +34199,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34240,7 +34240,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1260,
+    "reserveRiskPrimaryLagDays": -1261,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34373,7 +34373,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34414,7 +34414,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1259,
+    "reserveRiskPrimaryLagDays": -1260,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34547,7 +34547,7 @@
         "deep": 0.00068171675
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34588,7 +34588,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1258,
+    "reserveRiskPrimaryLagDays": -1259,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34721,7 +34721,7 @@
         "deep": 0.00068144061
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34762,7 +34762,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1257,
+    "reserveRiskPrimaryLagDays": -1258,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -34895,7 +34895,7 @@
         "deep": 0.00068096906
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -34936,7 +34936,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1256,
+    "reserveRiskPrimaryLagDays": -1257,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35069,7 +35069,7 @@
         "deep": 0.00068063879
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35110,7 +35110,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1255,
+    "reserveRiskPrimaryLagDays": -1256,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35243,7 +35243,7 @@
         "deep": 0.00068015915
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35284,7 +35284,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1254,
+    "reserveRiskPrimaryLagDays": -1255,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35417,7 +35417,7 @@
         "deep": 0.00067959164
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35458,7 +35458,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1253,
+    "reserveRiskPrimaryLagDays": -1254,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35591,7 +35591,7 @@
         "deep": 0.00067930096
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35632,7 +35632,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1252,
+    "reserveRiskPrimaryLagDays": -1253,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35765,7 +35765,7 @@
         "deep": 0.00067746673
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35806,7 +35806,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1251,
+    "reserveRiskPrimaryLagDays": -1252,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -35939,7 +35939,7 @@
         "deep": 0.00067723054
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -35980,7 +35980,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1250,
+    "reserveRiskPrimaryLagDays": -1251,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36113,7 +36113,7 @@
         "deep": 0.00067698244
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -36154,7 +36154,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1249,
+    "reserveRiskPrimaryLagDays": -1250,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36287,7 +36287,7 @@
         "deep": 0.00067569725
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -36328,7 +36328,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1248,
+    "reserveRiskPrimaryLagDays": -1249,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36461,7 +36461,7 @@
         "deep": 0.00067514194
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -36502,7 +36502,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1247,
+    "reserveRiskPrimaryLagDays": -1248,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36635,7 +36635,7 @@
         "deep": 0.00067443965
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -36676,7 +36676,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1246,
+    "reserveRiskPrimaryLagDays": -1247,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36809,7 +36809,7 @@
         "deep": 0.00067412462
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -36850,7 +36850,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1245,
+    "reserveRiskPrimaryLagDays": -1246,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -36983,7 +36983,7 @@
         "deep": 0.00067401819
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37024,7 +37024,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1244,
+    "reserveRiskPrimaryLagDays": -1245,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -37157,7 +37157,7 @@
         "deep": 0.00067382287
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37198,7 +37198,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1243,
+    "reserveRiskPrimaryLagDays": -1244,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -37331,7 +37331,7 @@
         "deep": 0.00067373828
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37372,7 +37372,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1242,
+    "reserveRiskPrimaryLagDays": -1243,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -37505,7 +37505,7 @@
         "deep": 0.0006733482900000001
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37546,7 +37546,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1241,
+    "reserveRiskPrimaryLagDays": -1242,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -37679,7 +37679,7 @@
         "deep": 0.0006726932900000001
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37720,7 +37720,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1240,
+    "reserveRiskPrimaryLagDays": -1241,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -37853,7 +37853,7 @@
         "deep": 0.00067169143
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -37894,7 +37894,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1239,
+    "reserveRiskPrimaryLagDays": -1240,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38027,7 +38027,7 @@
         "deep": 0.00067148111
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38068,7 +38068,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1238,
+    "reserveRiskPrimaryLagDays": -1239,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38201,7 +38201,7 @@
         "deep": 0.00066935051
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38242,7 +38242,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1237,
+    "reserveRiskPrimaryLagDays": -1238,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38375,7 +38375,7 @@
         "deep": 0.00066704132
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38416,7 +38416,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1236,
+    "reserveRiskPrimaryLagDays": -1237,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38549,7 +38549,7 @@
         "deep": 0.00066588413
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38590,7 +38590,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1235,
+    "reserveRiskPrimaryLagDays": -1236,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38723,7 +38723,7 @@
         "deep": 0.0006650642499999999
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38764,7 +38764,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1234,
+    "reserveRiskPrimaryLagDays": -1235,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -38897,7 +38897,7 @@
         "deep": 0.00066469951
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -38938,7 +38938,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1233,
+    "reserveRiskPrimaryLagDays": -1234,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39071,7 +39071,7 @@
         "deep": 0.00066277352
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39112,7 +39112,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1232,
+    "reserveRiskPrimaryLagDays": -1233,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39245,7 +39245,7 @@
         "deep": 0.00066166619
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39286,7 +39286,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1231,
+    "reserveRiskPrimaryLagDays": -1232,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39419,7 +39419,7 @@
         "deep": 0.00066150823
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39460,7 +39460,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1230,
+    "reserveRiskPrimaryLagDays": -1231,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39593,7 +39593,7 @@
         "deep": 0.0006610872
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39634,7 +39634,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1229,
+    "reserveRiskPrimaryLagDays": -1230,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39767,7 +39767,7 @@
         "deep": 0.00066030864
       },
       "sthSopr": {
-        "trigger": 0.9904735732793212,
+        "trigger": 0.9904822100148769,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39808,7 +39808,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1228,
+    "reserveRiskPrimaryLagDays": -1229,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -39941,7 +39941,7 @@
         "deep": 0.00065825797
       },
       "sthSopr": {
-        "trigger": 0.9903983122563196,
+        "trigger": 0.9904735732793212,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -39982,7 +39982,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1227,
+    "reserveRiskPrimaryLagDays": -1228,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40115,7 +40115,7 @@
         "deep": 0.0006581168900000001
       },
       "sthSopr": {
-        "trigger": 0.9903842065101154,
+        "trigger": 0.9903983122563196,
         "deep": 0.982861366223042
       },
       "sthMvrv": {
@@ -40156,7 +40156,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1226,
+    "reserveRiskPrimaryLagDays": -1227,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40289,7 +40289,7 @@
         "deep": 0.0006575693699999999
       },
       "sthSopr": {
-        "trigger": 0.9903031333758296,
+        "trigger": 0.9903842065101154,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -40330,7 +40330,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1225,
+    "reserveRiskPrimaryLagDays": -1226,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40463,7 +40463,7 @@
         "deep": 0.0006575016
       },
       "sthSopr": {
-        "trigger": 0.9902971552999932,
+        "trigger": 0.9903031333758296,
         "deep": 0.9828298056314136
       },
       "sthMvrv": {
@@ -40504,7 +40504,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1224,
+    "reserveRiskPrimaryLagDays": -1225,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40637,7 +40637,7 @@
         "deep": 0.0006568481500000001
       },
       "sthSopr": {
-        "trigger": 0.9902777788508009,
+        "trigger": 0.9902971552999932,
         "deep": 0.9828061334358184
       },
       "sthMvrv": {
@@ -40678,7 +40678,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1223,
+    "reserveRiskPrimaryLagDays": -1224,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40811,7 +40811,7 @@
         "deep": 0.00065561004
       },
       "sthSopr": {
-        "trigger": 0.9902750216995911,
+        "trigger": 0.9902777788508009,
         "deep": 0.9827866980031955
       },
       "sthMvrv": {
@@ -40852,7 +40852,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1222,
+    "reserveRiskPrimaryLagDays": -1223,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -40985,7 +40985,7 @@
         "deep": 0.00065538348
       },
       "sthSopr": {
-        "trigger": 0.9902643779201973,
+        "trigger": 0.9902750216995911,
         "deep": 0.982697236080192
       },
       "sthMvrv": {
@@ -41026,7 +41026,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1221,
+    "reserveRiskPrimaryLagDays": -1222,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -41159,7 +41159,7 @@
         "deep": 0.00065512444
       },
       "sthSopr": {
-        "trigger": 0.9902424862706984,
+        "trigger": 0.9902643779201973,
         "deep": 0.982667839308898
       },
       "sthMvrv": {
@@ -41200,7 +41200,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1220,
+    "reserveRiskPrimaryLagDays": -1221,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -41333,7 +41333,7 @@
         "deep": 0.0006546146500000001
       },
       "sthSopr": {
-        "trigger": 0.9902347016910859,
+        "trigger": 0.9902424862706984,
         "deep": 0.982601012945155
       },
       "sthMvrv": {
@@ -41374,7 +41374,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1219,
+    "reserveRiskPrimaryLagDays": -1220,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -41507,7 +41507,7 @@
         "deep": 0.00065444387
       },
       "sthSopr": {
-        "trigger": 0.9902050802635359,
+        "trigger": 0.9902341857546212,
         "deep": 0.982588906991811
       },
       "sthMvrv": {
@@ -41548,7 +41548,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1218,
+    "reserveRiskPrimaryLagDays": -1219,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -41722,7 +41722,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1217,
+    "reserveRiskPrimaryLagDays": -1218,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -41896,7 +41896,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1216,
+    "reserveRiskPrimaryLagDays": -1217,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42070,7 +42070,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1215,
+    "reserveRiskPrimaryLagDays": -1216,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42244,7 +42244,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1214,
+    "reserveRiskPrimaryLagDays": -1215,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42377,7 +42377,7 @@
         "deep": 0.00065305452
       },
       "sthSopr": {
-        "trigger": 0.9902050802635359,
+        "trigger": 0.9902341857546212,
         "deep": 0.9824661457433396
       },
       "sthMvrv": {
@@ -42418,7 +42418,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1213,
+    "reserveRiskPrimaryLagDays": -1214,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42592,7 +42592,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1212,
+    "reserveRiskPrimaryLagDays": -1213,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42766,7 +42766,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1211,
+    "reserveRiskPrimaryLagDays": -1212,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -42940,7 +42940,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1210,
+    "reserveRiskPrimaryLagDays": -1211,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43114,7 +43114,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1209,
+    "reserveRiskPrimaryLagDays": -1210,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43288,7 +43288,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1208,
+    "reserveRiskPrimaryLagDays": -1209,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43462,7 +43462,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1207,
+    "reserveRiskPrimaryLagDays": -1208,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43636,7 +43636,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1206,
+    "reserveRiskPrimaryLagDays": -1207,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43810,7 +43810,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1205,
+    "reserveRiskPrimaryLagDays": -1206,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -43984,7 +43984,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1204,
+    "reserveRiskPrimaryLagDays": -1205,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -44158,7 +44158,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1203,
+    "reserveRiskPrimaryLagDays": -1204,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -44332,7 +44332,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1202,
+    "reserveRiskPrimaryLagDays": -1203,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -44506,7 +44506,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1201,
+    "reserveRiskPrimaryLagDays": -1202,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -44680,7 +44680,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1200,
+    "reserveRiskPrimaryLagDays": -1201,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -44854,7 +44854,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1199,
+    "reserveRiskPrimaryLagDays": -1200,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45028,7 +45028,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1198,
+    "reserveRiskPrimaryLagDays": -1199,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45202,7 +45202,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1197,
+    "reserveRiskPrimaryLagDays": -1198,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45376,7 +45376,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1196,
+    "reserveRiskPrimaryLagDays": -1197,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45550,7 +45550,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1195,
+    "reserveRiskPrimaryLagDays": -1196,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45724,7 +45724,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1194,
+    "reserveRiskPrimaryLagDays": -1195,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -45898,7 +45898,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1193,
+    "reserveRiskPrimaryLagDays": -1194,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46072,7 +46072,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1192,
+    "reserveRiskPrimaryLagDays": -1193,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46246,7 +46246,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1191,
+    "reserveRiskPrimaryLagDays": -1192,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46420,7 +46420,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1190,
+    "reserveRiskPrimaryLagDays": -1191,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46594,7 +46594,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1189,
+    "reserveRiskPrimaryLagDays": -1190,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46768,7 +46768,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1188,
+    "reserveRiskPrimaryLagDays": -1189,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -46942,7 +46942,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1187,
+    "reserveRiskPrimaryLagDays": -1188,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47116,7 +47116,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1186,
+    "reserveRiskPrimaryLagDays": -1187,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47290,7 +47290,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1185,
+    "reserveRiskPrimaryLagDays": -1186,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47464,7 +47464,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1184,
+    "reserveRiskPrimaryLagDays": -1185,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47638,7 +47638,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1183,
+    "reserveRiskPrimaryLagDays": -1184,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47812,7 +47812,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1182,
+    "reserveRiskPrimaryLagDays": -1183,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -47986,7 +47986,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1181,
+    "reserveRiskPrimaryLagDays": -1182,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48160,7 +48160,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1180,
+    "reserveRiskPrimaryLagDays": -1181,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48334,7 +48334,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1179,
+    "reserveRiskPrimaryLagDays": -1180,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48508,7 +48508,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1178,
+    "reserveRiskPrimaryLagDays": -1179,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48641,7 +48641,7 @@
         "deep": 0.00062546775
       },
       "sthSopr": {
-        "trigger": 0.9902050802635359,
+        "trigger": 0.9902341857546212,
         "deep": 0.9828061334358184
       },
       "sthMvrv": {
@@ -48682,7 +48682,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1177,
+    "reserveRiskPrimaryLagDays": -1178,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48815,7 +48815,7 @@
         "deep": 0.00062436792
       },
       "sthSopr": {
-        "trigger": 0.9902347016910859,
+        "trigger": 0.9902424862706984,
         "deep": 0.9828298056314136
       },
       "sthMvrv": {
@@ -48856,7 +48856,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1176,
+    "reserveRiskPrimaryLagDays": -1177,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -48989,7 +48989,7 @@
         "deep": 0.00061909088
       },
       "sthSopr": {
-        "trigger": 0.9902424862706984,
+        "trigger": 0.9902643779201973,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49030,7 +49030,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1175,
+    "reserveRiskPrimaryLagDays": -1176,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -49163,7 +49163,7 @@
         "deep": 0.00061745793
       },
       "sthSopr": {
-        "trigger": 0.9902643779201973,
+        "trigger": 0.9902750216995911,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49204,7 +49204,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1174,
+    "reserveRiskPrimaryLagDays": -1175,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -49337,7 +49337,7 @@
         "deep": 0.00061649429
       },
       "sthSopr": {
-        "trigger": 0.9902750216995911,
+        "trigger": 0.9902777788508009,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49378,7 +49378,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1173,
+    "reserveRiskPrimaryLagDays": -1174,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -49511,7 +49511,7 @@
         "deep": 0.00061624684
       },
       "sthSopr": {
-        "trigger": 0.9902777788508009,
+        "trigger": 0.9902971552999932,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49552,7 +49552,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1172,
+    "reserveRiskPrimaryLagDays": -1173,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -49685,7 +49685,7 @@
         "deep": 0.00061505831
       },
       "sthSopr": {
-        "trigger": 0.9902777788508009,
+        "trigger": 0.9902971552999932,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49726,7 +49726,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1171,
+    "reserveRiskPrimaryLagDays": -1172,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -49859,7 +49859,7 @@
         "deep": 0.00061383477
       },
       "sthSopr": {
-        "trigger": 0.9902777788508009,
+        "trigger": 0.9902971552999932,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -49900,7 +49900,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1170,
+    "reserveRiskPrimaryLagDays": -1171,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50033,7 +50033,7 @@
         "deep": 0.0006132291999999999
       },
       "sthSopr": {
-        "trigger": 0.9902971552999932,
+        "trigger": 0.9903031333758296,
         "deep": 0.9828493143922202
       },
       "sthMvrv": {
@@ -50074,7 +50074,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1169,
+    "reserveRiskPrimaryLagDays": -1170,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50207,7 +50207,7 @@
         "deep": 0.00061300832
       },
       "sthSopr": {
-        "trigger": 0.9903031333758296,
+        "trigger": 0.9903842065101154,
         "deep": 0.982861366223042
       },
       "sthMvrv": {
@@ -50248,7 +50248,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1168,
+    "reserveRiskPrimaryLagDays": -1169,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50381,7 +50381,7 @@
         "deep": 0.00061235502
       },
       "sthSopr": {
-        "trigger": 0.9903842065101154,
+        "trigger": 0.9903983122563196,
         "deep": 0.9828782303120981
       },
       "sthMvrv": {
@@ -50422,7 +50422,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1167,
+    "reserveRiskPrimaryLagDays": -1168,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50555,7 +50555,7 @@
         "deep": 0.00061140909
       },
       "sthSopr": {
-        "trigger": 0.9903983122563196,
+        "trigger": 0.9904410161810112,
         "deep": 0.9829156081857899
       },
       "sthMvrv": {
@@ -50596,7 +50596,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1166,
+    "reserveRiskPrimaryLagDays": -1167,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50729,7 +50729,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9904410161810112,
+        "trigger": 0.9904767420649774,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -50770,7 +50770,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1165,
+    "reserveRiskPrimaryLagDays": -1166,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -50903,7 +50903,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9904767420649774,
+        "trigger": 0.9904822100148769,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -50944,7 +50944,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1164,
+    "reserveRiskPrimaryLagDays": -1165,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51077,7 +51077,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9904767420649774,
+        "trigger": 0.9904822100148769,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -51118,7 +51118,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1163,
+    "reserveRiskPrimaryLagDays": -1164,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51251,7 +51251,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9904767420649774,
+        "trigger": 0.9904822100148769,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -51292,7 +51292,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1162,
+    "reserveRiskPrimaryLagDays": -1163,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51425,7 +51425,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9904822100148769,
+        "trigger": 0.9905518827442532,
         "deep": 0.982961895680332
       },
       "sthMvrv": {
@@ -51466,7 +51466,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1161,
+    "reserveRiskPrimaryLagDays": -1162,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51599,7 +51599,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9905518827442532,
+        "trigger": 0.990599211714561,
         "deep": 0.9831096989101631
       },
       "sthMvrv": {
@@ -51640,7 +51640,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1160,
+    "reserveRiskPrimaryLagDays": -1161,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51773,7 +51773,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990599211714561,
+        "trigger": 0.990611586582136,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -51814,7 +51814,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1159,
+    "reserveRiskPrimaryLagDays": -1160,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -51947,7 +51947,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -51988,7 +51988,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1158,
+    "reserveRiskPrimaryLagDays": -1159,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52121,7 +52121,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -52162,7 +52162,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1157,
+    "reserveRiskPrimaryLagDays": -1158,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52295,7 +52295,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -52336,7 +52336,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1156,
+    "reserveRiskPrimaryLagDays": -1157,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52469,7 +52469,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -52510,7 +52510,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1155,
+    "reserveRiskPrimaryLagDays": -1156,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52643,7 +52643,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -52684,7 +52684,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1154,
+    "reserveRiskPrimaryLagDays": -1155,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52817,7 +52817,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -52858,7 +52858,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1153,
+    "reserveRiskPrimaryLagDays": -1154,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -52991,7 +52991,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53032,7 +53032,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1152,
+    "reserveRiskPrimaryLagDays": -1153,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -53165,7 +53165,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53206,7 +53206,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1151,
+    "reserveRiskPrimaryLagDays": -1152,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -53339,7 +53339,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53380,7 +53380,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1150,
+    "reserveRiskPrimaryLagDays": -1151,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -53513,7 +53513,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.990611586582136,
+        "trigger": 0.9906150129007442,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53554,7 +53554,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1149,
+    "reserveRiskPrimaryLagDays": -1150,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -53687,7 +53687,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9906150129007442,
+        "trigger": 0.9906296963310053,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53728,7 +53728,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1148,
+    "reserveRiskPrimaryLagDays": -1149,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -53861,7 +53861,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9906296963310053,
+        "trigger": 0.9907771076179387,
         "deep": 0.9831880852549596
       },
       "sthMvrv": {
@@ -53902,7 +53902,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1147,
+    "reserveRiskPrimaryLagDays": -1148,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54035,7 +54035,7 @@
         "deep": 0.00061015088
       },
       "sthSopr": {
-        "trigger": 0.9907973343094754,
+        "trigger": 0.9908083477608527,
         "deep": 0.983224642593724
       },
       "sthMvrv": {
@@ -54076,7 +54076,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1146,
+    "reserveRiskPrimaryLagDays": -1147,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54250,7 +54250,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1145,
+    "reserveRiskPrimaryLagDays": -1146,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54424,7 +54424,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1144,
+    "reserveRiskPrimaryLagDays": -1145,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54598,7 +54598,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1143,
+    "reserveRiskPrimaryLagDays": -1144,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54772,7 +54772,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1142,
+    "reserveRiskPrimaryLagDays": -1143,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -54946,7 +54946,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1141,
+    "reserveRiskPrimaryLagDays": -1142,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55120,7 +55120,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1140,
+    "reserveRiskPrimaryLagDays": -1141,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55294,7 +55294,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1139,
+    "reserveRiskPrimaryLagDays": -1140,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55468,7 +55468,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1138,
+    "reserveRiskPrimaryLagDays": -1139,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55642,7 +55642,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1137,
+    "reserveRiskPrimaryLagDays": -1138,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55816,7 +55816,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1136,
+    "reserveRiskPrimaryLagDays": -1137,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -55990,7 +55990,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1135,
+    "reserveRiskPrimaryLagDays": -1136,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -56164,7 +56164,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1134,
+    "reserveRiskPrimaryLagDays": -1135,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -56338,7 +56338,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1133,
+    "reserveRiskPrimaryLagDays": -1134,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -56512,7 +56512,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1132,
+    "reserveRiskPrimaryLagDays": -1133,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -56686,7 +56686,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1131,
+    "reserveRiskPrimaryLagDays": -1132,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -56860,7 +56860,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1130,
+    "reserveRiskPrimaryLagDays": -1131,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57034,7 +57034,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1129,
+    "reserveRiskPrimaryLagDays": -1130,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57208,7 +57208,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1128,
+    "reserveRiskPrimaryLagDays": -1129,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57382,7 +57382,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1127,
+    "reserveRiskPrimaryLagDays": -1128,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57556,7 +57556,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1126,
+    "reserveRiskPrimaryLagDays": -1127,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57693,7 +57693,7 @@
         "deep": 0.9836533135795958
       },
       "sthMvrv": {
-        "trigger": 0.8997921600000001,
+        "trigger": 0.9000283800000001,
         "deep": 0.8173644
       },
       "lthSopr": {
@@ -57730,7 +57730,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1125,
+    "reserveRiskPrimaryLagDays": -1126,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -57867,7 +57867,7 @@
         "deep": 0.9837314325270176
       },
       "sthMvrv": {
-        "trigger": 0.90003622,
+        "trigger": 0.90036183,
         "deep": 0.8173644
       },
       "lthSopr": {
@@ -57904,7 +57904,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1124,
+    "reserveRiskPrimaryLagDays": -1125,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58041,7 +58041,7 @@
         "deep": 0.9837776680241294
       },
       "sthMvrv": {
-        "trigger": 0.90036183,
+        "trigger": 0.9006639999999999,
         "deep": 0.8173644
       },
       "lthSopr": {
@@ -58078,7 +58078,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1123,
+    "reserveRiskPrimaryLagDays": -1124,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58215,7 +58215,7 @@
         "deep": 0.9837940911585393
       },
       "sthMvrv": {
-        "trigger": 0.9006639999999999,
+        "trigger": 0.90076777,
         "deep": 0.8173644
       },
       "lthSopr": {
@@ -58252,7 +58252,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1122,
+    "reserveRiskPrimaryLagDays": -1123,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58389,7 +58389,7 @@
         "deep": 0.9838767458494284
       },
       "sthMvrv": {
-        "trigger": 0.90076777,
+        "trigger": 0.9007935300000001,
         "deep": 0.81789473
       },
       "lthSopr": {
@@ -58426,7 +58426,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1121,
+    "reserveRiskPrimaryLagDays": -1122,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58563,7 +58563,7 @@
         "deep": 0.9841505327917908
       },
       "sthMvrv": {
-        "trigger": 0.9007935300000001,
+        "trigger": 0.90098565,
         "deep": 0.817983445
       },
       "lthSopr": {
@@ -58600,7 +58600,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1120,
+    "reserveRiskPrimaryLagDays": -1121,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58737,7 +58737,7 @@
         "deep": 0.9842565537234937
       },
       "sthMvrv": {
-        "trigger": 0.90098565,
+        "trigger": 0.9015115,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -58774,7 +58774,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1119,
+    "reserveRiskPrimaryLagDays": -1120,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -58911,7 +58911,7 @@
         "deep": 0.9843035807693762
       },
       "sthMvrv": {
-        "trigger": 0.9015115,
+        "trigger": 0.9017518099999999,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -58948,7 +58948,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1118,
+    "reserveRiskPrimaryLagDays": -1119,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59085,7 +59085,7 @@
         "deep": 0.9843290603211099
       },
       "sthMvrv": {
-        "trigger": 0.9017518099999999,
+        "trigger": 0.90253239,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -59122,7 +59122,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1117,
+    "reserveRiskPrimaryLagDays": -1118,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59259,7 +59259,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90253239,
+        "trigger": 0.90332656,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -59296,7 +59296,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1116,
+    "reserveRiskPrimaryLagDays": -1117,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59433,7 +59433,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90332656,
+        "trigger": 0.9034936,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -59470,7 +59470,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1115,
+    "reserveRiskPrimaryLagDays": -1116,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59607,7 +59607,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.9034936,
+        "trigger": 0.9039651400000001,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -59644,7 +59644,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1114,
+    "reserveRiskPrimaryLagDays": -1115,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59781,7 +59781,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.9039651400000001,
+        "trigger": 0.9042789999999999,
         "deep": 0.818535085
       },
       "lthSopr": {
@@ -59818,7 +59818,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1113,
+    "reserveRiskPrimaryLagDays": -1114,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -59955,7 +59955,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.9042789999999999,
+        "trigger": 0.90435301,
         "deep": 0.8186978199999999
       },
       "lthSopr": {
@@ -59992,7 +59992,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1112,
+    "reserveRiskPrimaryLagDays": -1113,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60129,7 +60129,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90435301,
+        "trigger": 0.9043644399999999,
         "deep": 0.8200540000000001
       },
       "lthSopr": {
@@ -60166,7 +60166,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1111,
+    "reserveRiskPrimaryLagDays": -1112,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60303,7 +60303,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.9043644399999999,
+        "trigger": 0.90446265,
         "deep": 0.8200540000000001
       },
       "lthSopr": {
@@ -60340,7 +60340,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1110,
+    "reserveRiskPrimaryLagDays": -1111,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60477,7 +60477,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90446265,
+        "trigger": 0.90476946,
         "deep": 0.820354865
       },
       "lthSopr": {
@@ -60514,7 +60514,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1109,
+    "reserveRiskPrimaryLagDays": -1110,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60651,7 +60651,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90476946,
+        "trigger": 0.90494545,
         "deep": 0.8206728
       },
       "lthSopr": {
@@ -60688,7 +60688,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1108,
+    "reserveRiskPrimaryLagDays": -1109,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60825,7 +60825,7 @@
         "deep": 0.984336219159889
       },
       "sthMvrv": {
-        "trigger": 0.90494545,
+        "trigger": 0.90542014,
         "deep": 0.8207428649999999
       },
       "lthSopr": {
@@ -60862,7 +60862,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1107,
+    "reserveRiskPrimaryLagDays": -1108,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -60999,7 +60999,7 @@
         "deep": 0.9846235240174753
       },
       "sthMvrv": {
-        "trigger": 0.90542014,
+        "trigger": 0.90572377,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61036,7 +61036,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1106,
+    "reserveRiskPrimaryLagDays": -1107,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -61173,7 +61173,7 @@
         "deep": 0.9846877136013986
       },
       "sthMvrv": {
-        "trigger": 0.90572377,
+        "trigger": 0.9061987699999999,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61210,7 +61210,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1105,
+    "reserveRiskPrimaryLagDays": -1106,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -61347,7 +61347,7 @@
         "deep": 0.9847618709044504
       },
       "sthMvrv": {
-        "trigger": 0.9061987699999999,
+        "trigger": 0.90629531,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61384,7 +61384,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1104,
+    "reserveRiskPrimaryLagDays": -1105,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -61521,7 +61521,7 @@
         "deep": 0.984823966362981
       },
       "sthMvrv": {
-        "trigger": 0.90629531,
+        "trigger": 0.90675012,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61558,7 +61558,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1103,
+    "reserveRiskPrimaryLagDays": -1104,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -61695,7 +61695,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90675012,
+        "trigger": 0.90681934,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61732,7 +61732,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1102,
+    "reserveRiskPrimaryLagDays": -1103,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -61869,7 +61869,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90681934,
+        "trigger": 0.90701544,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -61906,7 +61906,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1101,
+    "reserveRiskPrimaryLagDays": -1102,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62043,7 +62043,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90701544,
+        "trigger": 0.9070951,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62080,7 +62080,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1100,
+    "reserveRiskPrimaryLagDays": -1101,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62217,7 +62217,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.9070951,
+        "trigger": 0.90736226,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62254,7 +62254,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1099,
+    "reserveRiskPrimaryLagDays": -1100,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62391,7 +62391,7 @@
         "deep": 0.9848540600137266
       },
       "sthMvrv": {
-        "trigger": 0.90736226,
+        "trigger": 0.90744896,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62428,7 +62428,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1098,
+    "reserveRiskPrimaryLagDays": -1099,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62565,7 +62565,7 @@
         "deep": 0.9848627420081149
       },
       "sthMvrv": {
-        "trigger": 0.90744896,
+        "trigger": 0.90801479,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62602,7 +62602,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1097,
+    "reserveRiskPrimaryLagDays": -1098,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62739,7 +62739,7 @@
         "deep": 0.9850146909315064
       },
       "sthMvrv": {
-        "trigger": 0.90801479,
+        "trigger": 0.90820022,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62776,7 +62776,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1096,
+    "reserveRiskPrimaryLagDays": -1097,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -62913,7 +62913,7 @@
         "deep": 0.9850484451353901
       },
       "sthMvrv": {
-        "trigger": 0.90820022,
+        "trigger": 0.90834771,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -62950,7 +62950,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1095,
+    "reserveRiskPrimaryLagDays": -1096,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -63087,7 +63087,7 @@
         "deep": 0.9850484451353901
       },
       "sthMvrv": {
-        "trigger": 0.90834771,
+        "trigger": 0.90865746,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -63124,7 +63124,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1094,
+    "reserveRiskPrimaryLagDays": -1095,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -63261,7 +63261,7 @@
         "deep": 0.9850484451353901
       },
       "sthMvrv": {
-        "trigger": 0.90865746,
+        "trigger": 0.90889111,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -63298,7 +63298,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1093,
+    "reserveRiskPrimaryLagDays": -1094,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
@@ -63435,7 +63435,7 @@
         "deep": 0.9850484451353901
       },
       "sthMvrv": {
-        "trigger": 0.90889111,
+        "trigger": 0.90908463,
         "deep": 0.82083764
       },
       "lthSopr": {
@@ -63472,7 +63472,7 @@
     "reserveRiskReplacementSource": null,
     "reserveRiskSourceMode": "primary",
     "reserveRiskLagDays": 0,
-    "reserveRiskPrimaryLagDays": -1092,
+    "reserveRiskPrimaryLagDays": -1093,
     "reserveRiskReplacementLagDays": 0,
     "reserveRiskSourceModeV4": "compat_mvrv_zscore",
     "reserveRiskSoftFallbackActive": false,
