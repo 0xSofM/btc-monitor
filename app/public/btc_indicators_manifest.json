@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T14:10:14.994209+00:00",
+  "generatedAt": "2026-12-30T23:52:06.293983+00:00",
   "latestDate": "2026-12-30",
-  "lastUpdated": "2026-12-30T14:10:14.973590+00:00",
+  "lastUpdated": "2026-12-30T23:52:06.264688+00:00",
   "historyRows": 6573,
   "historyLightRows": 924,
   "historyFiles": {
@@ -111,7 +111,7 @@
   "thresholdVersion": "v4_dynamic",
   "activeIndicatorCountV6": 8,
   "maxTotalScoreV6": 14,
-  "totalScoreV6": 8,
+  "totalScoreV6": 6,
   "dynamicThresholds": {
     "reserveRisk": {
       "trigger": 0.00059113972,
@@ -166,7 +166,7 @@
   },
   "sourceHealth": {
     "btc_price": {
-      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (blockchain_info_stats, updated)",
+      "source": "https://charts.bgeometrics.com/files/moving_average_price.json + live (coinbase_spot, updated)",
       "rows": 6573,
       "nonNullRows": 5268,
       "latestDate": "2026-12-30",
@@ -272,7 +272,7 @@
     "inactiveIndicators": [],
     "fallbackModeV6": "none",
     "dataFreshnessScoreV6": 1.0,
-    "signalConfidenceV6": 0.6857
+    "signalConfidenceV6": 0.6143
   },
   "schemaContract": {
     "canonicalModel": "core8_independent_valuation",
@@ -386,14 +386,14 @@
     "latestDate": "2026-12-30",
     "historyStartDate": "2020-08-11",
     "historyRows": 1557,
-    "officialHistoryRows": 1498,
+    "officialHistoryRows": 1499,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 0.9942,
+    "mnav": 0.9686,
     "band": "discount",
     "riskFlag": "stress",
     "isStale": false,
-    "mstrTimestampUtc": "2026-12-29T21:00:00",
-    "btcTimestamp": "2026-12-30T14:10:00"
+    "mstrTimestampUtc": "2026-12-30T21:00:00",
+    "btcTimestamp": "2026-12-30T23:51:00"
   }
 }
