@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T06:42:47.804798+00:00",
+  "generatedAt": "2027-01-01T19:46:56.399037+00:00",
   "latestDate": "2027-01-01",
-  "lastUpdated": "2027-01-01T06:42:47.787968+00:00",
+  "lastUpdated": "2027-01-01T19:46:56.379438+00:00",
   "historyRows": 6575,
   "historyLightRows": 924,
   "historyFiles": {
@@ -193,7 +193,7 @@
     "mvrv_zscore": {
       "source": "https://charts.bgeometrics.com/files/mvrv_zscore_data.json + https://bitcoin-data.com/v1/mvrv-zscore + derived_from_bgeometrics_caps",
       "rows": 6575,
-      "nonNullRows": 1463,
+      "nonNullRows": 1462,
       "latestDate": "2027-01-01",
       "latestNonNullDate": "2027-01-01",
       "status": "healthy"
@@ -390,11 +390,11 @@
     "officialHistoryRows": 1500,
     "historySource": "strategy_official_timeseries",
     "historySourceUrl": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
-    "mnav": 0.9984,
-    "band": "discount",
-    "riskFlag": "stress",
+    "mnav": 1.0036,
+    "band": "low_premium",
+    "riskFlag": "normal",
     "isStale": false,
     "mstrTimestampUtc": "2026-12-31T21:00:00",
-    "btcTimestamp": "2027-01-01T06:42:00"
+    "btcTimestamp": "2027-01-01T19:46:00"
   }
 }
